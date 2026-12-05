@@ -116,14 +116,6 @@
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
   {
-   "t_utc": "2026-12-05T06:00Z",
-   "t_jst": "12/05 15:00",
-   "wdir": 79,
-   "wspd": 2.0,
-   "north_comp": -0.7,
-   "cls": "弱風"
-  },
-  {
    "t_utc": "2026-12-05T07:00Z",
    "t_jst": "12/05 16:00",
    "wdir": 14,
@@ -202,6 +194,14 @@
    "wspd": 3.2,
    "north_comp": 2.9,
    "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-05T17:00Z",
+   "t_jst": "12/06 02:00",
+   "wdir": 342,
+   "wspd": 2.5,
+   "north_comp": 2.4,
+   "cls": "弱風"
   }
  ],
  "errors": [],
@@ -217,8 +217,8 @@
    "time_jst": "12/05 20:00",
    "to": "北風"
   },
-  "metar_age_min": 26
+  "metar_age_min": 32
  },
- "generated_at_utc": "2026-12-05T06:55Z",
- "generated_at_jst": "12/05 15:55"
+ "generated_at_utc": "2026-12-05T07:01Z",
+ "generated_at_jst": "12/05 16:01"
 }
