@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-05T18:00Z",
+   "obs_jst": "12/06 03:00",
+   "raw": "METAR RJTT 051800Z 00000KT 9999 FEW020 BKN/// 13/08 Q1015 NOSIG",
+   "wdir": 0,
+   "wspd": 0,
+   "wgst": null,
+   "north_comp": 0.0,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-05T17:30Z",
    "obs_jst": "12/06 02:30",
    "raw": "METAR RJTT 051730Z 27003KT 9999 FEW020 BKN/// 13/08 Q1015 NOSIG",
@@ -65,53 +75,35 @@
    "wgst": null,
    "north_comp": 4.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-05T14:30Z",
-   "obs_jst": "12/05 23:30",
-   "raw": "METAR RJTT 051430Z 27007KT 9999 FEW020 BKN/// 13/10 Q1017 NOSIG",
-   "wdir": 270,
-   "wspd": 7,
-   "wgst": null,
-   "north_comp": 3.5,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 051105Z 0512/0618 32006KT 9999 FEW030 \n  TEMPO 0523/0603 4000 -SHRA BR FEW005 BKN008 \n  BECMG 0609/0612 04010KT",
+ "taf_raw": "TAF RJTT 051705Z 0518/0700 33010KT 8000 -SHRA FEW008 BKN012 \n  TEMPO 0600/0603 4000 -SHRA BR FEW005 BKN008 \n  TEMPO 0603/0605 FEW005 BKN008 \n  BECMG 0612/0615 04008KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/05 21:00",
-   "to_jst": "12/07 03:00",
-   "from_utc": "2026-12-05T12:00Z",
-   "wdir": 320,
-   "wspd": 6,
+   "from_jst": "12/06 03:00",
+   "to_jst": "12/07 09:00",
+   "from_utc": "2026-12-05T18:00Z",
+   "wdir": 330,
+   "wspd": 10,
    "wgst": null,
-   "north_comp": 5.9,
+   "north_comp": 10.0,
    "cls": "北風"
   },
   {
    "change": "BECMG",
-   "from_jst": "12/06 18:00",
-   "to_jst": "12/06 21:00",
-   "from_utc": "2026-12-06T09:00Z",
+   "from_jst": "12/06 21:00",
+   "to_jst": "12/07 00:00",
+   "from_utc": "2026-12-06T12:00Z",
    "wdir": 40,
-   "wspd": 10,
+   "wspd": 8,
    "wgst": null,
-   "north_comp": 3.4,
-   "cls": "北風"
+   "north_comp": 2.7,
+   "cls": "弱風"
   }
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-05T17:00Z",
-   "t_jst": "12/06 02:00",
-   "wdir": 297,
-   "wspd": 1.7,
-   "north_comp": 1.4,
-   "cls": "弱風"
-  },
   {
    "t_utc": "2026-12-05T18:00Z",
    "t_jst": "12/06 03:00",
@@ -191,23 +183,28 @@
    "wspd": 4.6,
    "north_comp": -1.6,
    "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-06T04:00Z",
+   "t_jst": "12/06 13:00",
+   "wdir": 251,
+   "wspd": 4.1,
+   "north_comp": 0.8,
+   "cls": "弱風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "弱風",
-  "current_north_comp": 1.5,
+  "current_north_comp": 0.0,
   "metar_shift_last3h": null,
   "model_flip": {
    "time_jst": "12/06 09:00",
    "to": "北風"
   },
-  "taf_flip": {
-   "time_jst": "12/06 18:00",
-   "to": "北風"
-  },
-  "metar_age_min": 25
+  "taf_flip": null,
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-05T17:55Z",
- "generated_at_jst": "12/06 02:55"
+ "generated_at_utc": "2026-12-05T18:10Z",
+ "generated_at_jst": "12/06 03:10"
 }
