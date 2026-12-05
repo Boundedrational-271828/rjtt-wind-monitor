@@ -105,14 +105,6 @@
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
   {
-   "t_utc": "2026-12-05T15:00Z",
-   "t_jst": "12/06 00:00",
-   "wdir": 299,
-   "wspd": 4.0,
-   "north_comp": 3.4,
-   "cls": "北風"
-  },
-  {
    "t_utc": "2026-12-05T16:00Z",
    "t_jst": "12/06 01:00",
    "wdir": 320,
@@ -191,19 +183,25 @@
    "wspd": 4.9,
    "north_comp": 4.5,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-06T02:00Z",
+   "t_jst": "12/06 11:00",
+   "wdir": 267,
+   "wspd": 3.5,
+   "north_comp": 1.6,
+   "cls": "弱風"
   }
  ],
- "errors": [
-  "MODEL: <urlopen error [Errno 104] Connection reset by peer>"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 5.2,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 10
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-05T16:10Z",
- "generated_at_jst": "12/06 01:10"
+ "generated_at_utc": "2026-12-05T16:25Z",
+ "generated_at_jst": "12/06 01:25"
 }
