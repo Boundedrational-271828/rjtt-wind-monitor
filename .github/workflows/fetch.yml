@@ -23,6 +23,11 @@ jobs:
       - name: Fetch METAR / TAF / model wind
         run: python3 fetch.py
 
+      - name: Fetch runway operations (hourly, ntrack)
+        # 毎時最初の回だけ取得（ntrack.py 内で判定）。失敗しても METAR のコミットは続ける
+        continue-on-error: true
+        run: python3 ntrack.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
