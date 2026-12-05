@@ -1,42 +1,18 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-05T22:00Z",
-  "obs_jst": "12/06 07:00",
+  "obs_utc": "2026-12-05T23:00Z",
+  "obs_jst": "12/06 08:00",
   "ops": "北風",
   "period": "日中",
   "route": "新経路",
   "weather": "好天以外",
-  "ldg": "34L",
+  "ldg": "34L/34R",
   "dep": "05/34R",
   "code": "dnfo2",
-  "raw": "ILS Z RWY34L LDG RWY 34L DEP RWY 05/34R"
+  "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-05T16:30Z",
-   "obs_jst": "12/06 01:30",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "16L",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 16L"
-  },
-  {
-   "obs_utc": "2026-12-05T17:00Z",
-   "obs_jst": "12/06 02:00",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "16L",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 16L"
-  },
   {
    "obs_utc": "2026-12-05T17:30Z",
    "obs_jst": "12/06 02:30",
@@ -156,16 +132,33 @@
    "dep": "05/34R",
    "code": "dnfo2",
    "raw": "ILS Z RWY34L LDG RWY 34L DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-05T22:30Z",
+   "obs_jst": "12/06 07:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo2",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-05T23:00Z",
+   "obs_jst": "12/06 08:00",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo2",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
   }
  ],
  "flips_72h": [
-  {
-   "obs_utc": "2026-12-02T23:30Z",
-   "obs_jst": "12/03 08:30",
-   "prev_jst": "12/03 08:00",
-   "from": "北風",
-   "to": "南風"
-  },
   {
    "obs_utc": "2026-12-03T11:30Z",
    "obs_jst": "12/03 20:30",
@@ -189,5 +182,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-05T22:10Z"
+ "fetched_at_utc": "2026-12-05T23:10Z"
 }
