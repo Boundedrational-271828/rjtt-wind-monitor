@@ -1,0 +1,6 @@
+http_code=200
+size=101963
+time_total=1.585024
+remote_ip=153.150.251.91
+url_effective=https://www.ntrack.mlit.go.jp/NtrackTop/show
+curl_exit=0
