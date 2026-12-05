@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-05T16:00Z",
+   "obs_jst": "12/06 01:00",
+   "raw": "METAR RJTT 051600Z 30006KT 9999 FEW020 BKN/// 12/08 Q1016 NOSIG",
+   "wdir": 300,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 5.2,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-05T15:30Z",
    "obs_jst": "12/06 00:30",
    "raw": "METAR RJTT 051530Z 30007KT 9999 FEW020 BKN/// 12/08 Q1017 NOSIG",
@@ -64,16 +74,6 @@
    "wspd": 6,
    "wgst": null,
    "north_comp": 5.2,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-05T12:30Z",
-   "obs_jst": "12/05 21:30",
-   "raw": "METAR RJTT 051230Z 34008KT 9999 FEW020 SCT/// 15/11 Q1018 NOSIG",
-   "wdir": 340,
-   "wspd": 8,
-   "wgst": null,
-   "north_comp": 7.9,
    "cls": "北風"
   }
  ],
@@ -193,15 +193,17 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "MODEL: <urlopen error [Errno 104] Connection reset by peer>"
+ ],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 6.1,
+  "current_north_comp": 5.2,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-05T15:40Z",
- "generated_at_jst": "12/06 00:40"
+ "generated_at_utc": "2026-12-05T16:10Z",
+ "generated_at_jst": "12/06 01:10"
 }
