@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-06T22:30Z",
+   "obs_jst": "12/07 07:30",
+   "raw": "METAR RJTT 062230Z 36012KT 4500 -RA BR FEW005 BKN008 BKN025 13/12 Q1019 NOSIG",
+   "wdir": 360,
+   "wspd": 12,
+   "wgst": null,
+   "north_comp": 10.4,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-06T22:00Z",
    "obs_jst": "12/07 07:00",
    "raw": "METAR RJTT 062200Z 36013KT 4500 -RA BR FEW005 BKN008 BKN030 13/12 Q1018 NOSIG",
@@ -64,16 +74,6 @@
    "wspd": 8,
    "wgst": null,
    "north_comp": 6.9,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-06T19:00Z",
-   "obs_jst": "12/07 04:00",
-   "raw": "METAR RJTT 061900Z 03009KT 9999 -RA FEW007 SCT009 BKN030 13/12 Q1016 TEMPO FEW006 BKN009 BKN030",
-   "wdir": 30,
-   "wspd": 9,
-   "wgst": null,
-   "north_comp": 4.5,
    "cls": "北風"
   }
  ],
@@ -185,12 +185,12 @@
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 11.3,
+  "current_north_comp": 10.4,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-06T22:10Z",
- "generated_at_jst": "12/07 07:10"
+ "generated_at_utc": "2026-12-06T22:40Z",
+ "generated_at_jst": "12/07 07:40"
 }
