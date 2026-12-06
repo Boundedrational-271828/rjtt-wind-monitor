@@ -94,14 +94,6 @@
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
   {
-   "t_utc": "2026-12-06T15:00Z",
-   "t_jst": "12/07 00:00",
-   "wdir": 39,
-   "wspd": 2.8,
-   "north_comp": 1.0,
-   "cls": "弱風"
-  },
-  {
    "t_utc": "2026-12-06T16:00Z",
    "t_jst": "12/07 01:00",
    "wdir": 50,
@@ -180,17 +172,27 @@
    "wspd": 4.9,
    "north_comp": 4.4,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-07T02:00Z",
+   "t_jst": "12/07 11:00",
+   "wdir": 356,
+   "wspd": 5.3,
+   "north_comp": 4.8,
+   "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 502: Bad Gateway"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 4.5,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 10
+  "metar_age_min": 40
  },
- "generated_at_utc": "2026-12-06T15:40Z",
- "generated_at_jst": "12/07 00:40"
+ "generated_at_utc": "2026-12-06T16:10Z",
+ "generated_at_jst": "12/07 01:10"
 }
