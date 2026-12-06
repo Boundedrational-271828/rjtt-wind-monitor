@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-06T05:00Z",
-  "obs_jst": "12/06 14:00",
+  "obs_utc": "2026-12-06T06:02Z",
+  "obs_jst": "12/06 15:02",
   "ops": "南風",
   "period": "日中",
   "route": "従来",
@@ -13,30 +13,6 @@
   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-05T23:30Z",
-   "obs_jst": "12/06 08:30",
-   "ops": "南風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天以外",
-   "ldg": "22/23",
-   "dep": "16L/16R",
-   "code": "dsfo1",
-   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
-  },
-  {
-   "obs_utc": "2026-12-06T00:00Z",
-   "obs_jst": "12/06 09:00",
-   "ops": "南風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天以外",
-   "ldg": "22/23",
-   "dep": "16L/16R",
-   "code": "dsfo1",
-   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
-  },
   {
    "obs_utc": "2026-12-06T00:30Z",
    "obs_jst": "12/06 09:30",
@@ -228,6 +204,54 @@
    "dep": "16L/16R",
    "code": "dsfo1",
    "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2026-12-06T05:30Z",
+   "obs_jst": "12/06 14:30",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfo1",
+   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2026-12-06T05:35Z",
+   "obs_jst": "12/06 14:35",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfo1",
+   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2026-12-06T06:00Z",
+   "obs_jst": "12/06 15:00",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfo1",
+   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2026-12-06T06:02Z",
+   "obs_jst": "12/06 15:02",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfo1",
+   "raw": "ILS RWY22/ILS Z RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
   }
  ],
  "flips_72h": [
@@ -261,5 +285,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-06T05:10Z"
+ "fetched_at_utc": "2026-12-06T06:10Z"
 }
