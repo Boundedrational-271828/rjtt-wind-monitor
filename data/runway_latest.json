@@ -1,54 +1,18 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-06T13:00Z",
-  "obs_jst": "12/06 22:00",
+  "obs_utc": "2026-12-06T14:00Z",
+  "obs_jst": "12/06 23:00",
   "ops": "北風",
-  "period": "日中",
-  "route": "従来",
-  "weather": "好天以外",
-  "ldg": "34L/34R",
-  "dep": "05/34R",
-  "code": "dnfo1",
-  "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  "period": "深夜早朝",
+  "route": "",
+  "weather": "",
+  "ldg": "34R",
+  "dep": "05",
+  "code": "non",
+  "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-06T07:21Z",
-   "obs_jst": "12/06 16:21",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo2",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-06T07:30Z",
-   "obs_jst": "12/06 16:30",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo2",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-06T08:00Z",
-   "obs_jst": "12/06 17:00",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo2",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
   {
    "obs_utc": "2026-12-06T08:30Z",
    "obs_jst": "12/06 17:30",
@@ -204,6 +168,30 @@
    "dep": "05/34R",
    "code": "dnfo1",
    "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-06T13:30Z",
+   "obs_jst": "12/06 22:30",
+   "ops": "北風",
+   "period": "深夜早朝",
+   "route": "",
+   "weather": "",
+   "ldg": "34R",
+   "dep": "05",
+   "code": "non",
+   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
+  },
+  {
+   "obs_utc": "2026-12-06T14:00Z",
+   "obs_jst": "12/06 23:00",
+   "ops": "北風",
+   "period": "深夜早朝",
+   "route": "",
+   "weather": "",
+   "ldg": "34R",
+   "dep": "05",
+   "code": "non",
+   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
   }
  ],
  "flips_72h": [
@@ -237,5 +225,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-06T13:10Z"
+ "fetched_at_utc": "2026-12-06T14:10Z"
 }
