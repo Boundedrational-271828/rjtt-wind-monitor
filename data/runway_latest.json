@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-07T00:00Z",
-  "obs_jst": "12/07 09:00",
+  "obs_utc": "2026-12-07T01:00Z",
+  "obs_jst": "12/07 10:00",
   "ops": "北風",
   "period": "日中",
   "route": "新経路",
@@ -13,42 +13,6 @@
   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-06T18:15Z",
-   "obs_jst": "12/07 03:15",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
-  },
-  {
-   "obs_utc": "2026-12-06T18:30Z",
-   "obs_jst": "12/07 03:30",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
-  },
-  {
-   "obs_utc": "2026-12-06T19:00Z",
-   "obs_jst": "12/07 04:00",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
-  },
   {
    "obs_utc": "2026-12-06T19:30Z",
    "obs_jst": "12/07 04:30",
@@ -216,6 +180,30 @@
    "dep": "05/34R",
    "code": "dnfo2",
    "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-07T00:30Z",
+   "obs_jst": "12/07 09:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo2",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-07T01:00Z",
+   "obs_jst": "12/07 10:00",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo2",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
   }
  ],
  "flips_72h": [
@@ -249,5 +237,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-07T00:10Z"
+ "fetched_at_utc": "2026-12-07T01:10Z"
 }
