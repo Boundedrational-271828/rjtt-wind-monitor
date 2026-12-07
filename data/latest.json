@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-07T02:00Z",
+   "obs_jst": "12/07 11:00",
+   "raw": "METAR RJTT 070200Z 01010KT 9000 FEW008 BKN010 14/12 Q1019 TEMPO 4000 -RA BR FEW005 BKN008",
+   "wdir": 10,
+   "wspd": 10,
+   "wgst": null,
+   "north_comp": 7.7,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-07T01:30Z",
    "obs_jst": "12/07 10:30",
    "raw": "METAR RJTT 070130Z 36010KT 9000 -RA FEW008 BKN010 13/12 Q1019 TEMPO 4000 -RA BR FEW005 BKN008",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 9.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-06T22:30Z",
-   "obs_jst": "12/07 07:30",
-   "raw": "METAR RJTT 062230Z 36012KT 4500 -RA BR FEW005 BKN008 BKN025 13/12 Q1019 NOSIG",
-   "wdir": 360,
-   "wspd": 12,
-   "wgst": null,
-   "north_comp": 10.4,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 062305Z 0700/0806 36010KT 9000 FEW008 BKN015 BKN030 \n  TEMPO 0700/0704 4000 -RA BR FEW005 BKN008 \n  TEMPO 0704/0715 FEW005 BKN008 \n  TEMPO 0715/0721 3000 SHRA BR FEW003 SCT005 BKN008 \n  BECMG 0800/0803 10006KT",
@@ -104,14 +104,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-07T01:00Z",
-   "t_jst": "12/07 10:00",
-   "wdir": 360,
-   "wspd": 5.6,
-   "north_comp": 4.8,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-07T02:00Z",
    "t_jst": "12/07 11:00",
@@ -191,20 +183,28 @@
    "wspd": 5.9,
    "north_comp": 5.5,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-07T12:00Z",
+   "t_jst": "12/07 21:00",
+   "wdir": 345,
+   "wspd": 5.8,
+   "north_comp": 5.6,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 8.7,
+  "current_north_comp": 7.7,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": {
    "time_jst": "12/08 09:00",
    "to": "南風"
   },
-  "metar_age_min": 10
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-07T01:40Z",
- "generated_at_jst": "12/07 10:40"
+ "generated_at_utc": "2026-12-07T02:10Z",
+ "generated_at_jst": "12/07 11:10"
 }
