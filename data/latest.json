@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-07T00:00Z",
+   "obs_jst": "12/07 09:00",
+   "raw": "METAR RJTT 070000Z 36010KT 7000 -RA FEW006 BKN009 13/12 Q1020 TEMPO 4000 -RA BR",
+   "wdir": 360,
+   "wspd": 10,
+   "wgst": null,
+   "north_comp": 8.7,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-06T23:30Z",
    "obs_jst": "12/07 08:30",
    "raw": "METAR RJTT 062330Z 36011KT 7000 -RA FEW007 BKN009 13/12 Q1019 TEMPO 4000 -RA BR",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 11.3,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-06T20:30Z",
-   "obs_jst": "12/07 05:30",
-   "raw": "METAR RJTT 062030Z 35013KT 4000 -RA BR FEW003 BKN006 13/12 Q1017 TEMPO 3000 -RA BR",
-   "wdir": 350,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 12.2,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 062305Z 0700/0806 36010KT 9000 FEW008 BKN015 BKN030 \n  TEMPO 0700/0704 4000 -RA BR FEW005 BKN008 \n  TEMPO 0704/0715 FEW005 BKN008 \n  TEMPO 0715/0721 3000 SHRA BR FEW003 SCT005 BKN008 \n  BECMG 0800/0803 10006KT",
@@ -104,14 +104,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-06T23:00Z",
-   "t_jst": "12/07 08:00",
-   "wdir": 358,
-   "wspd": 6.2,
-   "north_comp": 5.5,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-07T00:00Z",
    "t_jst": "12/07 09:00",
@@ -191,20 +183,28 @@
    "wspd": 6.2,
    "north_comp": 6.1,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-07T10:00Z",
+   "t_jst": "12/07 19:00",
+   "wdir": 341,
+   "wspd": 6.0,
+   "north_comp": 5.9,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 9.5,
+  "current_north_comp": 8.7,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": {
    "time_jst": "12/08 09:00",
    "to": "南風"
   },
-  "metar_age_min": 10
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-06T23:40Z",
- "generated_at_jst": "12/07 08:40"
+ "generated_at_utc": "2026-12-07T00:10Z",
+ "generated_at_jst": "12/07 09:10"
 }
