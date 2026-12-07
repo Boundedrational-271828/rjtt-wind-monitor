@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-07T23:30Z",
+   "obs_jst": "12/08 08:30",
+   "raw": "METAR RJTT 072330Z 33008KT 6000 FEW004 BKN006 BKN010 13/13 Q1004 NOSIG",
+   "wdir": 330,
+   "wspd": 8,
+   "wgst": null,
+   "north_comp": 8.0,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-07T23:00Z",
    "obs_jst": "12/08 08:00",
    "raw": "METAR RJTT 072300Z 33007KT 7000 FEW005 BKN006 BKN010 13/12 Q1004 NOSIG",
@@ -65,51 +75,19 @@
    "wgst": null,
    "north_comp": -0.5,
    "cls": "弱風"
-  },
-  {
-   "obs_utc": "2026-12-07T20:00Z",
-   "obs_jst": "12/08 05:00",
-   "raw": "METAR RJTT 072000Z 36004KT 9999 -SHRA FEW003 BKN005 BKN015 13/12 Q1005 TEMPO 4000 -SHRA BR",
-   "wdir": 360,
-   "wspd": 4,
-   "wgst": null,
-   "north_comp": 3.5,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 071705Z 0718/0900 33006KT 8000 FEW008 BKN015 \n  TEMPO 0718/0721 4000 -SHRA BR FEW003 BKN005 \n  TEMPO 0721/0800 FEW005 BKN008 \n  BECMG 0802/0804 12004KT \n  BECMG 0806/0809 04010KT",
+ "taf_raw": "TAF RJTT 072305Z 0800/0906 36012KT 9999 FEW030 BKN050 \n  TEMPO 0903/0906 4000 -RA BR FEW005 BKN008",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/08 03:00",
-   "to_jst": "12/09 09:00",
-   "from_utc": "2026-12-07T18:00Z",
-   "wdir": 330,
-   "wspd": 6,
+   "from_jst": "12/08 09:00",
+   "to_jst": "12/09 15:00",
+   "from_utc": "2026-12-08T00:00Z",
+   "wdir": 360,
+   "wspd": 12,
    "wgst": null,
-   "north_comp": 6.0,
-   "cls": "北風"
-  },
-  {
-   "change": "BECMG",
-   "from_jst": "12/08 11:00",
-   "to_jst": "12/08 13:00",
-   "from_utc": "2026-12-08T02:00Z",
-   "wdir": 120,
-   "wspd": 4,
-   "wgst": null,
-   "north_comp": -3.5,
-   "cls": "南風"
-  },
-  {
-   "change": "BECMG",
-   "from_jst": "12/08 15:00",
-   "to_jst": "12/08 18:00",
-   "from_utc": "2026-12-08T06:00Z",
-   "wdir": 40,
-   "wspd": 10,
-   "wgst": null,
-   "north_comp": 3.4,
+   "north_comp": 10.4,
    "cls": "北風"
   }
  ],
@@ -207,15 +185,12 @@
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 7.0,
+  "current_north_comp": 8.0,
   "metar_shift_last3h": "南風→北風",
   "model_flip": null,
-  "taf_flip": {
-   "time_jst": "12/08 11:00",
-   "to": "南風"
-  },
+  "taf_flip": null,
   "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-07T23:10Z",
- "generated_at_jst": "12/08 08:10"
+ "generated_at_utc": "2026-12-07T23:40Z",
+ "generated_at_jst": "12/08 08:40"
 }
