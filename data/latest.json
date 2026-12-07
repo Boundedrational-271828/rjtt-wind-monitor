@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-07T21:00Z",
+   "obs_jst": "12/08 06:00",
+   "raw": "METAR RJTT 072100Z 17010KT 9999 -SHRA FEW003 BKN140 13/12 Q1003 TEMPO 4000 -SHRA BR FEW003 BKN005 BECMG TL2140 34006KT",
+   "wdir": 170,
+   "wspd": 10,
+   "wgst": null,
+   "north_comp": -9.4,
+   "cls": "南風"
+  },
+  {
    "obs_utc": "2026-12-07T20:30Z",
    "obs_jst": "12/08 05:30",
    "raw": "METAR RJTT 072030Z 07003KT 040V100 5000 -SHRA BR FEW003 BKN015 BKN030 13/12 Q1004 BECMG 35006KT TEMPO 4000 -SHRA BR FEW003 BKN005",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 6.1,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-07T17:30Z",
-   "obs_jst": "12/08 02:30",
-   "raw": "METAR RJTT 071730Z 35007KT 4000 -SHRA BR FEW003 SCT004 BKN006 13/12 Q1008 TEMPO FEW003 BKN005",
-   "wdir": 350,
-   "wspd": 7,
-   "wgst": null,
-   "north_comp": 6.6,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 071705Z 0718/0900 33006KT 8000 FEW008 BKN015 \n  TEMPO 0718/0721 4000 -SHRA BR FEW003 BKN005 \n  TEMPO 0721/0800 FEW005 BKN008 \n  BECMG 0802/0804 12004KT \n  BECMG 0806/0809 04010KT",
@@ -115,14 +115,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-07T20:00Z",
-   "t_jst": "12/08 05:00",
-   "wdir": 306,
-   "wspd": 4.3,
-   "north_comp": 3.9,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-07T21:00Z",
    "t_jst": "12/08 06:00",
@@ -202,23 +194,31 @@
    "wspd": 1.2,
    "north_comp": 1.2,
    "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-08T07:00Z",
+   "t_jst": "12/08 16:00",
+   "wdir": 344,
+   "wspd": 3.6,
+   "north_comp": 3.5,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
-  "current_cls": "弱風",
-  "current_north_comp": -0.5,
-  "metar_shift_last3h": null,
+  "current_cls": "南風",
+  "current_north_comp": -9.4,
+  "metar_shift_last3h": "北風→南風",
   "model_flip": {
-   "time_jst": "12/08 05:00",
+   "time_jst": "12/08 06:00",
    "to": "北風"
   },
   "taf_flip": {
-   "time_jst": "12/08 11:00",
-   "to": "南風"
+   "time_jst": "12/08 15:00",
+   "to": "北風"
   },
   "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-07T20:40Z",
- "generated_at_jst": "12/08 05:40"
+ "generated_at_utc": "2026-12-07T21:10Z",
+ "generated_at_jst": "12/08 06:10"
 }
