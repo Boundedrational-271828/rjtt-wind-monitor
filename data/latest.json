@@ -182,15 +182,18 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 502: Bad Gateway",
+  "TAF: HTTP Error 502: Bad Gateway"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 7.1,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 10
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-08T21:40Z",
- "generated_at_jst": "12/09 06:40"
+ "generated_at_utc": "2026-12-08T21:55Z",
+ "generated_at_jst": "12/09 06:55"
 }
