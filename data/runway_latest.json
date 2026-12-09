@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-09T11:00Z",
-  "obs_jst": "12/09 20:00",
+  "obs_utc": "2026-12-09T12:00Z",
+  "obs_jst": "12/09 21:00",
   "ops": "北風",
   "period": "日中",
   "route": "従来",
@@ -13,42 +13,6 @@
   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-09T05:11Z",
-   "obs_jst": "12/09 14:11",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo1",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-09T05:30Z",
-   "obs_jst": "12/09 14:30",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo1",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-09T06:00Z",
-   "obs_jst": "12/09 15:00",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天以外",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfo2",
-   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
   {
    "obs_utc": "2026-12-09T06:17Z",
    "obs_jst": "12/09 15:17",
@@ -216,6 +180,42 @@
    "dep": "05/34R",
    "code": "dnfo1",
    "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-09T11:25Z",
+   "obs_jst": "12/09 20:25",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo1",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-09T11:30Z",
+   "obs_jst": "12/09 20:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo1",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-09T12:00Z",
+   "obs_jst": "12/09 21:00",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo1",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
   }
  ],
  "flips_72h": [
@@ -235,5 +235,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-09T11:10Z"
+ "fetched_at_utc": "2026-12-09T12:10Z"
 }
