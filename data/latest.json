@@ -204,15 +204,17 @@
    "cls": "弱風"
   }
  ],
- "errors": [],
+ "errors": [
+  "MODEL: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 14.1,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 10
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-10T18:40Z",
- "generated_at_jst": "12/11 03:40"
+ "generated_at_utc": "2026-12-10T18:55Z",
+ "generated_at_jst": "12/11 03:55"
 }
