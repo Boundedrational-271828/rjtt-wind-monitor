@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-10T05:30Z",
+   "obs_jst": "12/10 14:30",
+   "raw": "METAR RJTT 100530Z 34012KT 3500 -RA BR FEW005 BKN020 08/08 Q1020 TEMPO FEW005 BKN008",
+   "wdir": 340,
+   "wspd": 12,
+   "wgst": null,
+   "north_comp": 11.8,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-10T05:00Z",
    "obs_jst": "12/10 14:00",
    "raw": "METAR RJTT 100500Z 34012KT 7000 -RA FEW007 BKN010 09/08 Q1020 TEMPO 4000 -RA BR FEW006 BKN008",
@@ -65,29 +75,19 @@
    "wgst": null,
    "north_comp": 11.3,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-10T02:00Z",
-   "obs_jst": "12/10 11:00",
-   "raw": "METAR RJTT 100200Z 35013KT 9999 FEW012 BKN015 BKN030 10/07 Q1022 TEMPO FEW012 BKN014",
-   "wdir": 350,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 12.2,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 092305Z 1000/1106 36014KT 9999 FEW008 BKN015 \n  TEMPO 1004/1009 4000 -RA BR FEW005 BKN008 \n  TEMPO 1009/1015 3000 RA BR FEW005 BKN008 \n  TEMPO 1015/1018 4000 -RA BR FEW005 BKN008 \n  BECMG 1103/1106 09004KT",
+ "taf_raw": "TAF RJTT 100505Z 1006/1112 35018KT 7000 -RA FEW008 BKN012 \n  TEMPO 1006/1010 4000 -RA BR FEW005 BKN008 \n  TEMPO 1010/1016 3000 RA BR FEW005 BKN008 \n  TEMPO 1016/1021 4000 -RA BR FEW005 BKN008 \n  BECMG 1103/1106 07004KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/10 09:00",
-   "to_jst": "12/11 15:00",
-   "from_utc": "2026-12-10T00:00Z",
-   "wdir": 360,
-   "wspd": 14,
+   "from_jst": "12/10 15:00",
+   "to_jst": "12/11 21:00",
+   "from_utc": "2026-12-10T06:00Z",
+   "wdir": 350,
+   "wspd": 18,
    "wgst": null,
-   "north_comp": 12.1,
+   "north_comp": 16.9,
    "cls": "北風"
   },
   {
@@ -95,10 +95,10 @@
    "from_jst": "12/11 12:00",
    "to_jst": "12/11 15:00",
    "from_utc": "2026-12-11T03:00Z",
-   "wdir": 90,
+   "wdir": 70,
    "wspd": 4,
    "wgst": null,
-   "north_comp": -2.0,
+   "north_comp": -0.7,
    "cls": "弱風"
   }
  ],
@@ -200,8 +200,8 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-10T05:25Z",
- "generated_at_jst": "12/10 14:25"
+ "generated_at_utc": "2026-12-10T05:40Z",
+ "generated_at_jst": "12/10 14:40"
 }
