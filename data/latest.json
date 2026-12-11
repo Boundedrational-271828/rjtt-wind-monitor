@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-11T08:00Z",
+   "obs_jst": "12/11 17:00",
+   "raw": "METAR RJTT 110800Z 02006KT 9999 FEW020 BKN/// 13/08 Q1019 NOSIG",
+   "wdir": 20,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 3.9,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-11T07:30Z",
    "obs_jst": "12/11 16:30",
    "raw": "METAR RJTT 110730Z 03005KT 9999 FEW020 SCT023 BKN/// 12/08 Q1019 NOSIG",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": -1.4,
    "cls": "弱風"
-  },
-  {
-   "obs_utc": "2026-12-11T04:30Z",
-   "obs_jst": "12/11 13:30",
-   "raw": "METAR RJTT 110430Z 07004KT 050V110 9999 FEW020 BKN034 BKN/// 12/08 Q1016 NOSIG",
-   "wdir": 70,
-   "wspd": 4,
-   "wgst": null,
-   "north_comp": -0.7,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF RJTT 110505Z 1106/1212 08004KT 9999 FEW020 BKN040 \n  BECMG 1107/1109 01006KT \n  BECMG 1200/1203 14006KT \n  BECMG 1206/1209 35016KT",
@@ -126,14 +126,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-11T07:00Z",
-   "t_jst": "12/11 16:00",
-   "wdir": 21,
-   "wspd": 4.4,
-   "north_comp": 2.8,
-   "cls": "弱風"
-  },
   {
    "t_utc": "2026-12-11T08:00Z",
    "t_jst": "12/11 17:00",
@@ -213,23 +205,28 @@
    "wspd": 2.0,
    "north_comp": 1.9,
    "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-11T18:00Z",
+   "t_jst": "12/12 03:00",
+   "wdir": 351,
+   "wspd": 2.4,
+   "north_comp": 2.2,
+   "cls": "弱風"
   }
  ],
  "errors": [],
  "assessment": {
-  "current_cls": "弱風",
-  "current_north_comp": 2.5,
+  "current_cls": "北風",
+  "current_north_comp": 3.9,
   "metar_shift_last3h": null,
-  "model_flip": {
-   "time_jst": "12/11 17:00",
-   "to": "北風"
-  },
+  "model_flip": null,
   "taf_flip": {
-   "time_jst": "12/11 16:00",
-   "to": "北風"
+   "time_jst": "12/12 09:00",
+   "to": "南風"
   },
-  "metar_age_min": 10
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-11T07:40Z",
- "generated_at_jst": "12/11 16:40"
+ "generated_at_utc": "2026-12-11T08:10Z",
+ "generated_at_jst": "12/11 17:10"
 }
