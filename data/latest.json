@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-11T22:30Z",
+   "obs_jst": "12/12 07:30",
+   "raw": "METAR RJTT 112230Z 35007KT 9999 FEW010 BKN025 BKN045 12/09 Q1024 NOSIG",
+   "wdir": 350,
+   "wspd": 7,
+   "wgst": null,
+   "north_comp": 6.6,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-11T22:00Z",
    "obs_jst": "12/12 07:00",
    "raw": "METAR RJTT 112200Z 01008KT 9999 FEW010 BKN040 12/09 Q1024 NOSIG",
@@ -60,16 +70,6 @@
    "obs_utc": "2026-12-11T19:30Z",
    "obs_jst": "12/12 04:30",
    "raw": "METAR RJTT 111930Z 02007KT 9999 FEW020 BKN060 BKN/// 12/09 Q1023 NOSIG",
-   "wdir": 20,
-   "wspd": 7,
-   "wgst": null,
-   "north_comp": 4.5,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-11T19:00Z",
-   "obs_jst": "12/12 04:00",
-   "raw": "METAR RJTT 111900Z 02007KT 9999 FEW020 BKN060 12/09 Q1023 NOSIG",
    "wdir": 20,
    "wspd": 7,
    "wgst": null,
@@ -215,17 +215,15 @@
    "cls": "北風"
   }
  ],
- "errors": [
-  "MODEL: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 6.1,
+  "current_north_comp": 6.6,
   "metar_shift_last3h": "南風→北風",
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-11T22:25Z",
- "generated_at_jst": "12/12 07:25"
+ "generated_at_utc": "2026-12-11T22:40Z",
+ "generated_at_jst": "12/12 07:40"
 }
