@@ -215,7 +215,10 @@
    "cls": "弱風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 403: Forbidden",
+  "TAF: HTTP Error 403: Forbidden"
+ ],
  "assessment": {
   "current_cls": "弱風",
   "current_north_comp": -0.7,
@@ -228,8 +231,8 @@
    "time_jst": "12/12 15:00",
    "to": "北風"
   },
-  "metar_age_min": 11
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-11T20:40Z",
- "generated_at_jst": "12/12 05:40"
+ "generated_at_utc": "2026-12-11T20:55Z",
+ "generated_at_jst": "12/12 05:55"
 }
