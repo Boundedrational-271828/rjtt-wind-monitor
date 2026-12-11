@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-11T02:30Z",
+   "obs_jst": "12/11 11:30",
+   "raw": "METAR RJTT 110230Z VRB02KT 9999 FEW010 BKN023 BKN040 11/08 Q1017 NOSIG",
+   "wdir": "VRB",
+   "wspd": 2,
+   "wgst": null,
+   "north_comp": 0.0,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-11T02:00Z",
    "obs_jst": "12/11 11:00",
    "raw": "METAR RJTT 110200Z 36004KT 330V030 9999 FEW010 BKN023 BKN040 11/08 Q1017 NOSIG",
@@ -64,16 +74,6 @@
    "wspd": 8,
    "wgst": null,
    "north_comp": 6.9,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-10T23:00Z",
-   "obs_jst": "12/11 08:00",
-   "raw": "METAR RJTT 102300Z 35010KT 9999 FEW010 BKN020 09/06 Q1017 NOSIG",
-   "wdir": 350,
-   "wspd": 10,
-   "wgst": null,
-   "north_comp": 9.4,
    "cls": "北風"
   }
  ],
@@ -193,18 +193,15 @@
    "cls": "弱風"
   }
  ],
- "errors": [
-  "METAR: HTTP Error 403: Forbidden",
-  "TAF: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "assessment": {
-  "current_cls": "北風",
-  "current_north_comp": 3.5,
+  "current_cls": "弱風",
+  "current_north_comp": 0.0,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-11T02:25Z",
- "generated_at_jst": "12/11 11:25"
+ "generated_at_utc": "2026-12-11T02:40Z",
+ "generated_at_jst": "12/11 11:40"
 }
