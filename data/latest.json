@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-12T22:30Z",
+   "obs_jst": "12/13 07:30",
+   "raw": "METAR RJTT 122230Z 36008KT 9999 FEW030 SCT060 BKN/// 09/05 Q1030 NOSIG",
+   "wdir": 360,
+   "wspd": 8,
+   "wgst": null,
+   "north_comp": 6.9,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-12T22:00Z",
    "obs_jst": "12/13 07:00",
    "raw": "METAR RJTT 122200Z 01009KT 9999 FEW030 BKN060 BKN/// 09/06 Q1030 NOSIG",
@@ -60,16 +70,6 @@
    "obs_utc": "2026-12-12T19:30Z",
    "obs_jst": "12/13 04:30",
    "raw": "METAR RJTT 121930Z 02006KT CAVOK 09/05 Q1029 NOSIG",
-   "wdir": 20,
-   "wspd": 6,
-   "wgst": null,
-   "north_comp": 3.9,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-12T19:00Z",
-   "obs_jst": "12/13 04:00",
-   "raw": "METAR RJTT 121900Z 02006KT CAVOK 09/05 Q1029 NOSIG",
    "wdir": 20,
    "wspd": 6,
    "wgst": null,
@@ -182,17 +182,15 @@
    "cls": "弱風"
   }
  ],
- "errors": [
-  "MODEL: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 6.9,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-12T22:25Z",
- "generated_at_jst": "12/13 07:25"
+ "generated_at_utc": "2026-12-12T22:40Z",
+ "generated_at_jst": "12/13 07:40"
 }
