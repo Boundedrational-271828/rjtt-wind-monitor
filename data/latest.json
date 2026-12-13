@@ -94,14 +94,6 @@
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
   {
-   "t_utc": "2026-12-13T21:00Z",
-   "t_jst": "12/14 06:00",
-   "wdir": 328,
-   "wspd": 5.9,
-   "north_comp": 5.9,
-   "cls": "北風"
-  },
-  {
    "t_utc": "2026-12-13T22:00Z",
    "t_jst": "12/14 07:00",
    "wdir": 343,
@@ -180,17 +172,28 @@
    "wspd": 8.2,
    "north_comp": 6.8,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-14T08:00Z",
+   "t_jst": "12/14 17:00",
+   "wdir": 13,
+   "wspd": 7.2,
+   "north_comp": 5.3,
+   "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 403: Forbidden",
+  "TAF: HTTP Error 403: Forbidden"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 10.4,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 40
  },
- "generated_at_utc": "2026-12-13T21:40Z",
- "generated_at_jst": "12/14 06:40"
+ "generated_at_utc": "2026-12-13T22:10Z",
+ "generated_at_jst": "12/14 07:10"
 }
