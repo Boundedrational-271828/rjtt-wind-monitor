@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-13T19:00Z",
+   "obs_jst": "12/14 04:00",
+   "raw": "METAR RJTT 131900Z 32007KT 9999 -RA FEW008 BKN014 09/08 Q1019 TEMPO FEW005 BKN008",
+   "wdir": 320,
+   "wspd": 7,
+   "wgst": null,
+   "north_comp": 6.9,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-13T18:30Z",
    "obs_jst": "12/14 03:30",
    "raw": "METAR RJTT 131830Z 34010KT 9999 -RA FEW008 BKN014 09/07 Q1019 TEMPO FEW005 BKN008",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 10.3,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-13T15:30Z",
-   "obs_jst": "12/14 00:30",
-   "raw": "METAR RJTT 131530Z 35011KT 9999 -RA FEW010 BKN020 09/08 Q1022 TEMPO FEW008 BKN012",
-   "wdir": 350,
-   "wspd": 11,
-   "wgst": null,
-   "north_comp": 10.3,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 131705Z 1318/1500 35014KT 8000 -RA FEW008 BKN012 \n  TEMPO 1318/1403 3000 RA BR FEW005 BKN008",
@@ -93,14 +93,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-13T18:00Z",
-   "t_jst": "12/14 03:00",
-   "wdir": 346,
-   "wspd": 5.8,
-   "north_comp": 5.6,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-13T19:00Z",
    "t_jst": "12/14 04:00",
@@ -180,19 +172,25 @@
    "wspd": 9.1,
    "north_comp": 8.6,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-14T05:00Z",
+   "t_jst": "12/14 14:00",
+   "wdir": 355,
+   "wspd": 8.6,
+   "north_comp": 7.8,
+   "cls": "北風"
   }
  ],
- "errors": [
-  "MODEL: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 9.8,
+  "current_north_comp": 6.9,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 26
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-13T18:55Z",
- "generated_at_jst": "12/14 03:55"
+ "generated_at_utc": "2026-12-13T19:10Z",
+ "generated_at_jst": "12/14 04:10"
 }
