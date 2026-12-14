@@ -77,17 +77,17 @@
    "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 132305Z 1400/1506 35018KT 8000 -RA FEW008 BKN012 \n  TEMPO 1400/1402 4000 -RA BR FEW005 BKN007 \n  TEMPO 1402/1407 FEW005 BKN007",
+ "taf_raw": "TAF RJTT 140505Z 1406/1512 02014KT 9000 -RA FEW008 BKN012 \n  TEMPO 1406/1409 FEW005 BKN008",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/14 09:00",
-   "to_jst": "12/15 15:00",
-   "from_utc": "2026-12-14T00:00Z",
-   "wdir": 350,
-   "wspd": 18,
+   "from_jst": "12/14 15:00",
+   "to_jst": "12/15 21:00",
+   "from_utc": "2026-12-14T06:00Z",
+   "wdir": 20,
+   "wspd": 14,
    "wgst": null,
-   "north_comp": 16.9,
+   "north_comp": 9.0,
    "cls": "北風"
   }
  ],
@@ -189,8 +189,8 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 40
  },
- "generated_at_utc": "2026-12-14T05:10Z",
- "generated_at_jst": "12/14 14:10"
+ "generated_at_utc": "2026-12-14T05:40Z",
+ "generated_at_jst": "12/14 14:40"
 }
