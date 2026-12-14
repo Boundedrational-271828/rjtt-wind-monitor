@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-14T23:30Z",
+   "obs_jst": "12/15 08:30",
+   "raw": "METAR RJTT 142330Z 04018KT 9999 FEW020 BKN045 BKN070 08/03 Q1025 NOSIG",
+   "wdir": 40,
+   "wspd": 18,
+   "wgst": null,
+   "north_comp": 6.2,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-14T23:00Z",
    "obs_jst": "12/15 08:00",
    "raw": "METAR RJTT 142300Z 05019KT 9999 FEW020 BKN070 08/04 Q1025 NOSIG",
@@ -65,29 +75,30 @@
    "wgst": null,
    "north_comp": 4.4,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-14T20:00Z",
-   "obs_jst": "12/15 05:00",
-   "raw": "METAR RJTT 142000Z 04015KT 9999 -SHRA FEW010 SCT035 BKN070 09/05 Q1022 NOSIG",
-   "wdir": 40,
-   "wspd": 15,
-   "wgst": null,
-   "north_comp": 5.1,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 141705Z 1418/1600 03018KT 9999 FEW020 BKN050",
+ "taf_raw": "TAF RJTT 142305Z 1500/1606 04016KT 9999 FEW030 \n  BECMG 1512/1515 34012KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/15 03:00",
-   "to_jst": "12/16 09:00",
-   "from_utc": "2026-12-14T18:00Z",
-   "wdir": 30,
-   "wspd": 18,
+   "from_jst": "12/15 09:00",
+   "to_jst": "12/16 15:00",
+   "from_utc": "2026-12-15T00:00Z",
+   "wdir": 40,
+   "wspd": 16,
    "wgst": null,
-   "north_comp": 9.0,
+   "north_comp": 5.5,
+   "cls": "北風"
+  },
+  {
+   "change": "BECMG",
+   "from_jst": "12/15 21:00",
+   "to_jst": "12/16 00:00",
+   "from_utc": "2026-12-15T12:00Z",
+   "wdir": 340,
+   "wspd": 12,
+   "wgst": null,
+   "north_comp": 11.8,
    "cls": "北風"
   }
  ],
@@ -182,15 +193,17 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "MODEL: HTTP Error 429: Too Many Requests"
+ ],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 3.3,
+  "current_north_comp": 6.2,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-14T23:10Z",
- "generated_at_jst": "12/15 08:10"
+ "generated_at_utc": "2026-12-14T23:40Z",
+ "generated_at_jst": "12/15 08:40"
 }
