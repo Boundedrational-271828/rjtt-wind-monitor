@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-14T10:00Z",
+   "obs_jst": "12/14 19:00",
+   "raw": "METAR RJTT 141000Z 04015KT 9999 FEW010 SCT045 BKN060 10/08 Q1017 NOSIG",
+   "wdir": 40,
+   "wspd": 15,
+   "wgst": null,
+   "north_comp": 5.1,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-14T09:30Z",
    "obs_jst": "12/14 18:30",
    "raw": "METAR RJTT 140930Z 03013KT 9999 FEW010 BKN060 09/08 Q1017 TEMPO 4000 -RA BR",
@@ -65,42 +75,24 @@
    "wgst": null,
    "north_comp": 9.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-14T06:30Z",
-   "obs_jst": "12/14 15:30",
-   "raw": "METAR RJTT 140630Z 36013KT 4000 -DZ BR FEW007 BKN008 BKN012 09/09 Q1015 NOSIG",
-   "wdir": 360,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 11.3,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF AMD RJTT 140636Z 1406/1512 02014KT 6000 -RA FEW008 BKN012 \n  TEMPO 1406/1412 3000 -RA BR FEW003 BKN008",
+ "taf_raw": "TAF AMD RJTT 140953Z 1409/1512 03014KT 9999 FEW015 BKN030",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/14 15:00",
+   "from_jst": "12/14 18:00",
    "to_jst": "12/15 21:00",
-   "from_utc": "2026-12-14T06:00Z",
-   "wdir": 20,
+   "from_utc": "2026-12-14T09:00Z",
+   "wdir": 30,
    "wspd": 14,
    "wgst": null,
-   "north_comp": 9.0,
+   "north_comp": 7.0,
    "cls": "北風"
   }
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-14T09:00Z",
-   "t_jst": "12/14 18:00",
-   "wdir": 7,
-   "wspd": 6.3,
-   "north_comp": 5.0,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-14T10:00Z",
    "t_jst": "12/14 19:00",
@@ -180,17 +172,25 @@
    "wspd": 9.2,
    "north_comp": 3.9,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-14T20:00Z",
+   "t_jst": "12/15 05:00",
+   "wdir": 34,
+   "wspd": 9.7,
+   "north_comp": 4.3,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 6.5,
+  "current_north_comp": 5.1,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-14T09:40Z",
- "generated_at_jst": "12/14 18:40"
+ "generated_at_utc": "2026-12-14T10:10Z",
+ "generated_at_jst": "12/14 19:10"
 }
