@@ -96,49 +96,49 @@
   {
    "t_utc": "2026-12-14T00:00Z",
    "t_jst": "12/14 09:00",
-   "wdir": 350,
-   "wspd": 7.9,
-   "north_comp": 7.4,
+   "wdir": 347,
+   "wspd": 8.0,
+   "north_comp": 7.7,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T01:00Z",
    "t_jst": "12/14 10:00",
-   "wdir": 337,
-   "wspd": 7.4,
-   "north_comp": 7.3,
+   "wdir": 341,
+   "wspd": 7.2,
+   "north_comp": 7.1,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T02:00Z",
    "t_jst": "12/14 11:00",
-   "wdir": 339,
-   "wspd": 8.7,
-   "north_comp": 8.6,
+   "wdir": 340,
+   "wspd": 7.3,
+   "north_comp": 7.2,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T03:00Z",
    "t_jst": "12/14 12:00",
-   "wdir": 347,
-   "wspd": 8.4,
-   "north_comp": 8.0,
+   "wdir": 352,
+   "wspd": 8.1,
+   "north_comp": 7.5,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T04:00Z",
    "t_jst": "12/14 13:00",
-   "wdir": 350,
-   "wspd": 8.7,
-   "north_comp": 8.2,
+   "wdir": 348,
+   "wspd": 8.3,
+   "north_comp": 7.9,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T05:00Z",
    "t_jst": "12/14 14:00",
-   "wdir": 351,
-   "wspd": 8.7,
-   "north_comp": 8.1,
+   "wdir": 350,
+   "wspd": 8.9,
+   "north_comp": 8.4,
    "cls": "北風"
   },
   {
@@ -152,33 +152,33 @@
   {
    "t_utc": "2026-12-14T07:00Z",
    "t_jst": "12/14 16:00",
-   "wdir": 357,
-   "wspd": 8.8,
-   "north_comp": 7.8,
+   "wdir": 356,
+   "wspd": 9.0,
+   "north_comp": 8.1,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T08:00Z",
    "t_jst": "12/14 17:00",
-   "wdir": 8,
-   "wspd": 8.1,
-   "north_comp": 6.4,
+   "wdir": 359,
+   "wspd": 8.6,
+   "north_comp": 7.5,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T09:00Z",
    "t_jst": "12/14 18:00",
-   "wdir": 6,
-   "wspd": 7.8,
+   "wdir": 4,
+   "wspd": 7.6,
    "north_comp": 6.3,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-14T10:00Z",
    "t_jst": "12/14 19:00",
-   "wdir": 4,
-   "wspd": 7.8,
-   "north_comp": 6.5,
+   "wdir": 2,
+   "wspd": 7.4,
+   "north_comp": 6.3,
    "cls": "北風"
   }
  ],
@@ -189,8 +189,8 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-14T00:40Z",
- "generated_at_jst": "12/14 09:40"
+ "generated_at_utc": "2026-12-14T00:55Z",
+ "generated_at_jst": "12/14 09:55"
 }
