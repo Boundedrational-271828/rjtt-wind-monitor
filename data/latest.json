@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-15T17:30Z",
+   "obs_jst": "12/16 02:30",
+   "raw": "METAR RJTT 151730Z 35012KT 9999 BKN035 08/01 Q1026 NOSIG",
+   "wdir": 350,
+   "wspd": 12,
+   "wgst": null,
+   "north_comp": 11.3,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-15T17:00Z",
    "obs_jst": "12/16 02:00",
    "raw": "METAR RJTT 151700Z 33011KT 9999 BKN035 07/00 Q1027 NOSIG",
@@ -65,29 +75,19 @@
    "wgst": null,
    "north_comp": 8.4,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-15T14:00Z",
-   "obs_jst": "12/15 23:00",
-   "raw": "METAR RJTT 151400Z 01012KT 9999 FEW030 BKN045 08/02 Q1027 NOSIG",
-   "wdir": 10,
-   "wspd": 12,
-   "wgst": null,
-   "north_comp": 9.2,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 151105Z 1512/1618 35012KT 9999 FEW020 BKN040",
+ "taf_raw": "TAF RJTT 151705Z 1518/1700 35014KT 9999 FEW012 BKN020",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/15 21:00",
-   "to_jst": "12/17 03:00",
-   "from_utc": "2026-12-15T12:00Z",
+   "from_jst": "12/16 03:00",
+   "to_jst": "12/17 09:00",
+   "from_utc": "2026-12-15T18:00Z",
    "wdir": 350,
-   "wspd": 12,
+   "wspd": 14,
    "wgst": null,
-   "north_comp": 11.3,
+   "north_comp": 13.2,
    "cls": "北風"
   }
  ],
@@ -182,17 +182,15 @@
    "cls": "北風"
   }
  ],
- "errors": [
-  "TAF: HTTP Error 504: Gateway Time-out"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 11.0,
+  "current_north_comp": 11.3,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-15T17:25Z",
- "generated_at_jst": "12/16 02:25"
+ "generated_at_utc": "2026-12-15T17:40Z",
+ "generated_at_jst": "12/16 02:40"
 }
