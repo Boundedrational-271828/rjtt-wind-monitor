@@ -182,15 +182,17 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "TAF: HTTP Error 504: Gateway Time-out"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 11.0,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-15T17:10Z",
- "generated_at_jst": "12/16 02:10"
+ "generated_at_utc": "2026-12-15T17:25Z",
+ "generated_at_jst": "12/16 02:25"
 }
