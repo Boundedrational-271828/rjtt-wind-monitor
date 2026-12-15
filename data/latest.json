@@ -193,15 +193,17 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "MODEL: HTTP Error 429: Too Many Requests"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 5.1,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 10
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-15T06:40Z",
- "generated_at_jst": "12/15 15:40"
+ "generated_at_utc": "2026-12-15T06:55Z",
+ "generated_at_jst": "12/15 15:55"
 }
