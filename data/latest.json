@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-15T05:30Z",
+   "obs_jst": "12/15 14:30",
+   "raw": "METAR RJTT 150530Z 04014KT 9999 FEW020 SCT035 BKN050 09/02 Q1025 NOSIG",
+   "wdir": 40,
+   "wspd": 14,
+   "wgst": null,
+   "north_comp": 4.8,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-15T05:00Z",
    "obs_jst": "12/15 14:00",
    "raw": "METAR RJTT 150500Z 05012KT 9999 FEW020 BKN040 BKN050 09/02 Q1025 NOSIG",
@@ -65,40 +75,30 @@
    "wgst": null,
    "north_comp": 6.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-15T02:00Z",
-   "obs_jst": "12/15 11:00",
-   "raw": "METAR RJTT 150200Z 03014KT 9999 FEW020 BKN060 09/02 Q1025 NOSIG",
-   "wdir": 30,
-   "wspd": 14,
-   "wgst": null,
-   "north_comp": 7.0,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 142305Z 1500/1606 04016KT 9999 FEW030 \n  BECMG 1512/1515 34012KT",
+ "taf_raw": "TAF RJTT 150505Z 1506/1612 05016KT 9999 FEW030 BKN050 \n  BECMG 1512/1514 35012KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/15 09:00",
-   "to_jst": "12/16 15:00",
-   "from_utc": "2026-12-15T00:00Z",
-   "wdir": 40,
+   "from_jst": "12/15 15:00",
+   "to_jst": "12/16 21:00",
+   "from_utc": "2026-12-15T06:00Z",
+   "wdir": 50,
    "wspd": 16,
    "wgst": null,
-   "north_comp": 5.5,
-   "cls": "北風"
+   "north_comp": 2.8,
+   "cls": "弱風"
   },
   {
    "change": "BECMG",
    "from_jst": "12/15 21:00",
-   "to_jst": "12/16 00:00",
+   "to_jst": "12/15 23:00",
    "from_utc": "2026-12-15T12:00Z",
-   "wdir": 340,
+   "wdir": 350,
    "wspd": 12,
    "wgst": null,
-   "north_comp": 11.8,
+   "north_comp": 11.3,
    "cls": "北風"
   }
  ],
@@ -195,19 +195,13 @@
  ],
  "errors": [],
  "assessment": {
-  "current_cls": "弱風",
-  "current_north_comp": 2.1,
+  "current_cls": "北風",
+  "current_north_comp": 4.8,
   "metar_shift_last3h": null,
-  "model_flip": {
-   "time_jst": "12/15 18:00",
-   "to": "北風"
-  },
-  "taf_flip": {
-   "time_jst": "12/15 21:00",
-   "to": "北風"
-  },
-  "metar_age_min": 25
+  "model_flip": null,
+  "taf_flip": null,
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-15T05:25Z",
- "generated_at_jst": "12/15 14:25"
+ "generated_at_utc": "2026-12-15T05:40Z",
+ "generated_at_jst": "12/15 14:40"
 }
