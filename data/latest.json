@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-16T05:30Z",
+   "obs_jst": "12/16 14:30",
+   "raw": "METAR RJTT 160530Z 36011KT 9999 BKN023 08/03 Q1025 NOSIG",
+   "wdir": 360,
+   "wspd": 11,
+   "wgst": null,
+   "north_comp": 9.5,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-16T05:00Z",
    "obs_jst": "12/16 14:00",
    "raw": "METAR RJTT 160500Z 36012KT 9999 BKN027 08/02 Q1025 NOSIG",
@@ -65,29 +75,30 @@
    "wgst": null,
    "north_comp": 9.2,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-16T02:00Z",
-   "obs_jst": "12/16 11:00",
-   "raw": "METAR RJTT 160200Z 36010KT 9999 FEW020 BKN026 09/01 Q1026 NOSIG",
-   "wdir": 360,
-   "wspd": 10,
-   "wgst": null,
-   "north_comp": 8.7,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 152305Z 1600/1706 03012KT 9999 FEW015 BKN030 \n  TEMPO 1621/1703 3000 RA BR FEW005 BKN008 \n  TEMPO 1703/1706 4000 -RA BR FEW005 BKN008",
+ "taf_raw": "TAF RJTT 160505Z 1606/1712 01010KT 9999 FEW012 BKN020 \n  TEMPO 1700/1706 3000 RA BR FEW005 BKN008 \n  TEMPO 1706/1712 FEW005 BKN008 \n  BECMG 1709/1712 30006KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/16 09:00",
-   "to_jst": "12/17 15:00",
-   "from_utc": "2026-12-16T00:00Z",
-   "wdir": 30,
-   "wspd": 12,
+   "from_jst": "12/16 15:00",
+   "to_jst": "12/17 21:00",
+   "from_utc": "2026-12-16T06:00Z",
+   "wdir": 10,
+   "wspd": 10,
    "wgst": null,
-   "north_comp": 6.0,
+   "north_comp": 7.7,
+   "cls": "北風"
+  },
+  {
+   "change": "BECMG",
+   "from_jst": "12/17 18:00",
+   "to_jst": "12/17 21:00",
+   "from_utc": "2026-12-17T09:00Z",
+   "wdir": 300,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 5.2,
    "cls": "北風"
   }
  ],
@@ -185,12 +196,12 @@
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 10.4,
+  "current_north_comp": 9.5,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 10
  },
- "generated_at_utc": "2026-12-16T05:25Z",
- "generated_at_jst": "12/16 14:25"
+ "generated_at_utc": "2026-12-16T05:40Z",
+ "generated_at_jst": "12/16 14:40"
 }
