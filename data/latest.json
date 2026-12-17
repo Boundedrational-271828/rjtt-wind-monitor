@@ -107,89 +107,89 @@
   {
    "t_utc": "2026-12-17T05:00Z",
    "t_jst": "12/17 14:00",
-   "wdir": 9,
-   "wspd": 4.7,
-   "north_comp": 3.7,
-   "cls": "北風"
+   "wdir": 27,
+   "wspd": 3.5,
+   "north_comp": 1.9,
+   "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T06:00Z",
    "t_jst": "12/17 15:00",
-   "wdir": 334,
+   "wdir": 340,
    "wspd": 5.8,
-   "north_comp": 5.8,
+   "north_comp": 5.7,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-17T07:00Z",
    "t_jst": "12/17 16:00",
-   "wdir": 332,
-   "wspd": 5.7,
-   "north_comp": 5.7,
+   "wdir": 337,
+   "wspd": 5.5,
+   "north_comp": 5.5,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-17T08:00Z",
    "t_jst": "12/17 17:00",
-   "wdir": 39,
-   "wspd": 1.2,
-   "north_comp": 0.4,
+   "wdir": 270,
+   "wspd": 1.0,
+   "north_comp": 0.5,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T09:00Z",
    "t_jst": "12/17 18:00",
-   "wdir": 212,
-   "wspd": 1.8,
-   "north_comp": -0.8,
+   "wdir": 249,
+   "wspd": 1.7,
+   "north_comp": 0.3,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T10:00Z",
    "t_jst": "12/17 19:00",
-   "wdir": 256,
-   "wspd": 2.4,
+   "wdir": 264,
+   "wspd": 1.8,
    "north_comp": 0.7,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T11:00Z",
    "t_jst": "12/17 20:00",
-   "wdir": 238,
-   "wspd": 1.8,
-   "north_comp": -0.1,
+   "wdir": 256,
+   "wspd": 1.6,
+   "north_comp": 0.4,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T12:00Z",
    "t_jst": "12/17 21:00",
-   "wdir": 287,
-   "wspd": 2.0,
-   "north_comp": 1.5,
+   "wdir": 270,
+   "wspd": 1.9,
+   "north_comp": 1.0,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T13:00Z",
    "t_jst": "12/17 22:00",
-   "wdir": 274,
-   "wspd": 2.5,
-   "north_comp": 1.4,
+   "wdir": 282,
+   "wspd": 2.8,
+   "north_comp": 1.9,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T14:00Z",
    "t_jst": "12/17 23:00",
-   "wdir": 315,
-   "wspd": 3.8,
-   "north_comp": 3.7,
-   "cls": "北風"
+   "wdir": 284,
+   "wspd": 3.2,
+   "north_comp": 2.2,
+   "cls": "弱風"
   },
   {
    "t_utc": "2026-12-17T15:00Z",
    "t_jst": "12/18 00:00",
-   "wdir": 317,
-   "wspd": 3.7,
-   "north_comp": 3.6,
+   "wdir": 331,
+   "wspd": 4.4,
+   "north_comp": 4.4,
    "cls": "北風"
   }
  ],
@@ -200,8 +200,8 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-17T05:10Z",
- "generated_at_jst": "12/17 14:10"
+ "generated_at_utc": "2026-12-17T05:25Z",
+ "generated_at_jst": "12/17 14:25"
 }
