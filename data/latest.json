@@ -215,7 +215,9 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 504: Gateway Time-out"
+ ],
  "assessment": {
   "current_cls": "南風",
   "current_north_comp": -3.9,
@@ -228,8 +230,8 @@
    "time_jst": "12/18 15:00",
    "to": "北風"
   },
-  "metar_age_min": 10
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-18T06:10Z",
- "generated_at_jst": "12/18 15:10"
+ "generated_at_utc": "2026-12-18T06:25Z",
+ "generated_at_jst": "12/18 15:25"
 }
