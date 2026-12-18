@@ -116,51 +116,43 @@
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
   {
-   "t_utc": "2026-12-18T22:00Z",
-   "t_jst": "12/19 07:00",
-   "wdir": 24,
-   "wspd": 3.8,
-   "north_comp": 2.2,
-   "cls": "弱風"
-  },
-  {
    "t_utc": "2026-12-18T23:00Z",
    "t_jst": "12/19 08:00",
-   "wdir": 24,
-   "wspd": 3.4,
-   "north_comp": 2.0,
-   "cls": "弱風"
+   "wdir": 15,
+   "wspd": 5.2,
+   "north_comp": 3.7,
+   "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T00:00Z",
    "t_jst": "12/19 09:00",
-   "wdir": 27,
-   "wspd": 2.6,
-   "north_comp": 1.4,
+   "wdir": 19,
+   "wspd": 4.1,
+   "north_comp": 2.7,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T01:00Z",
    "t_jst": "12/19 10:00",
-   "wdir": 36,
-   "wspd": 3.3,
-   "north_comp": 1.3,
+   "wdir": 32,
+   "wspd": 3.7,
+   "north_comp": 1.7,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T02:00Z",
    "t_jst": "12/19 11:00",
-   "wdir": 36,
-   "wspd": 3.3,
-   "north_comp": 1.3,
+   "wdir": 47,
+   "wspd": 3.2,
+   "north_comp": 0.7,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T03:00Z",
    "t_jst": "12/19 12:00",
-   "wdir": 62,
-   "wspd": 3.3,
-   "north_comp": -0.1,
+   "wdir": 67,
+   "wspd": 3.0,
+   "north_comp": -0.4,
    "cls": "弱風"
   },
   {
@@ -174,39 +166,45 @@
   {
    "t_utc": "2026-12-19T05:00Z",
    "t_jst": "12/19 14:00",
-   "wdir": 74,
-   "wspd": 3.4,
-   "north_comp": -0.8,
+   "wdir": 81,
+   "wspd": 3.7,
+   "north_comp": -1.3,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T06:00Z",
    "t_jst": "12/19 15:00",
-   "wdir": 73,
-   "wspd": 2.6,
-   "north_comp": -0.6,
+   "wdir": 79,
+   "wspd": 3.0,
+   "north_comp": -1.0,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T07:00Z",
    "t_jst": "12/19 16:00",
-   "wdir": 61,
-   "wspd": 2.4,
-   "north_comp": -0.0,
+   "wdir": 63,
+   "wspd": 2.2,
+   "north_comp": -0.1,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-19T08:00Z",
    "t_jst": "12/19 17:00",
-   "wdir": 42,
-   "wspd": 2.3,
-   "north_comp": 0.7,
+   "wdir": 38,
+   "wspd": 2.2,
+   "north_comp": 0.8,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-19T09:00Z",
+   "t_jst": "12/19 18:00",
+   "wdir": 22,
+   "wspd": 3.1,
+   "north_comp": 1.9,
    "cls": "弱風"
   }
  ],
- "errors": [
-  "MODEL: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 3.0,
@@ -216,8 +214,8 @@
    "time_jst": "12/19 11:00",
    "to": "南風"
   },
-  "metar_age_min": 11
+  "metar_age_min": 26
  },
- "generated_at_utc": "2026-12-18T23:10Z",
- "generated_at_jst": "12/19 08:10"
+ "generated_at_utc": "2026-12-18T23:25Z",
+ "generated_at_jst": "12/19 08:25"
 }
