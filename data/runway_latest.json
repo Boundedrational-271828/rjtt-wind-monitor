@@ -1,42 +1,18 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-18T00:00Z",
-  "obs_jst": "12/18 09:00",
+  "obs_utc": "2026-12-18T01:00Z",
+  "obs_jst": "12/18 10:00",
   "ops": "北風",
   "period": "日中",
   "route": "新経路",
-  "weather": "好天以外",
+  "weather": "好天",
   "ldg": "34L/34R",
   "dep": "05/34R",
-  "code": "dnfo2",
-  "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  "code": "dnfi2",
+  "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-17T18:30Z",
-   "obs_jst": "12/18 03:30",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34L",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
-  },
-  {
-   "obs_utc": "2026-12-17T19:00Z",
-   "obs_jst": "12/18 04:00",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34L",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
-  },
   {
    "obs_utc": "2026-12-17T19:30Z",
    "obs_jst": "12/18 04:30",
@@ -156,9 +132,33 @@
    "dep": "05/34R",
    "code": "dnfo2",
    "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-18T00:30Z",
+   "obs_jst": "12/18 09:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天以外",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfo2",
+   "raw": "ILS Z RWY34L/ILS Z RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-18T01:00Z",
+   "obs_jst": "12/18 10:00",
+   "ops": "北風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfi2",
+   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
   }
  ],
  "flips_72h": [],
  "errors": [],
- "fetched_at_utc": "2026-12-18T00:10Z"
+ "fetched_at_utc": "2026-12-18T01:10Z"
 }
