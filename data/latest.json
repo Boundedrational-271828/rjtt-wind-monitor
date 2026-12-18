@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-18T07:00Z",
+   "obs_jst": "12/18 16:00",
+   "raw": "METAR RJTT 180700Z 14005KT 9999 FEW030 BKN/// 14/05 Q1016 BECMG TL0800 04012KT",
+   "wdir": 140,
+   "wspd": 5,
+   "wgst": null,
+   "north_comp": -4.9,
+   "cls": "南風"
+  },
+  {
    "obs_utc": "2026-12-18T06:30Z",
    "obs_jst": "12/18 15:30",
    "raw": "METAR RJTT 180630Z 15005KT 130V200 9999 FEW030 BKN/// 15/05 Q1016 BECMG TL0800 04012KT",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": -3.8,
    "cls": "南風"
-  },
-  {
-   "obs_utc": "2026-12-18T03:30Z",
-   "obs_jst": "12/18 12:30",
-   "raw": "METAR RJTT 180330Z 09004KT 9999 FEW030 16/07 Q1014 NOSIG",
-   "wdir": 90,
-   "wspd": 4,
-   "wgst": null,
-   "north_comp": -2.0,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF RJTT 180505Z 1806/1912 12008KT 9999 FEW030 SCT050 \n  BECMG 1806/1808 35014KT \n  BECMG 1903/1906 10005KT \n  BECMG 1909/1912 02008KT",
@@ -126,14 +126,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-18T06:00Z",
-   "t_jst": "12/18 15:00",
-   "wdir": 11,
-   "wspd": 5.0,
-   "north_comp": 3.8,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-18T07:00Z",
    "t_jst": "12/18 16:00",
@@ -213,23 +205,31 @@
    "wspd": 5.5,
    "north_comp": 5.4,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-18T17:00Z",
+   "t_jst": "12/19 02:00",
+   "wdir": 347,
+   "wspd": 5.2,
+   "north_comp": 5.0,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "南風",
-  "current_north_comp": -5.0,
+  "current_north_comp": -4.9,
   "metar_shift_last3h": null,
   "model_flip": {
-   "time_jst": "12/18 15:00",
+   "time_jst": "12/18 16:00",
    "to": "北風"
   },
   "taf_flip": {
-   "time_jst": "12/18 15:00",
+   "time_jst": "12/19 18:00",
    "to": "北風"
   },
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-18T06:40Z",
- "generated_at_jst": "12/18 15:40"
+ "generated_at_utc": "2026-12-18T07:10Z",
+ "generated_at_jst": "12/18 16:10"
 }
