@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-19T12:30Z",
+   "obs_jst": "12/19 21:30",
+   "raw": "METAR RJTT 191230Z 04006KT 9999 FEW015 BKN/// 11/07 Q1020 NOSIG",
+   "wdir": 40,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 2.1,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-19T12:00Z",
    "obs_jst": "12/19 21:00",
    "raw": "METAR RJTT 191200Z 02006KT 9999 FEW015 BKN/// 11/07 Q1021 NOSIG",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 3.4,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-19T09:00Z",
-   "obs_jst": "12/19 18:00",
-   "raw": "METAR RJTT 190900Z 05009KT 9999 FEW015 12/08 Q1021 NOSIG",
-   "wdir": 50,
-   "wspd": 9,
-   "wgst": null,
-   "north_comp": 1.6,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF RJTT 191105Z 1912/2018 36010KT 9999 FEW015 BKN030 \n  TEMPO 2000/2006 4000 -RA BR FEW005 BKN008 \n  BECMG 2006/2009 01020KT \n  TEMPO 2006/2012 3000 RA BR FEW003 BKN005 \n  TEMPO 2012/2015 4000 -RASN BR FEW003 BKN005 \n  TEMPO 2015/2018 2000 -SN BR FEW003 BKN005",
@@ -107,48 +107,48 @@
   {
    "t_utc": "2026-12-19T12:00Z",
    "t_jst": "12/19 21:00",
-   "wdir": 13,
-   "wspd": 4.2,
-   "north_comp": 3.1,
+   "wdir": 11,
+   "wspd": 4.0,
+   "north_comp": 3.0,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T13:00Z",
    "t_jst": "12/19 22:00",
-   "wdir": 8,
-   "wspd": 4.3,
-   "north_comp": 3.4,
+   "wdir": 5,
+   "wspd": 4.5,
+   "north_comp": 3.7,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T14:00Z",
    "t_jst": "12/19 23:00",
-   "wdir": 348,
-   "wspd": 4.6,
-   "north_comp": 4.4,
+   "wdir": 347,
+   "wspd": 4.4,
+   "north_comp": 4.2,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T15:00Z",
    "t_jst": "12/20 00:00",
-   "wdir": 340,
-   "wspd": 5.6,
-   "north_comp": 5.5,
+   "wdir": 341,
+   "wspd": 4.7,
+   "north_comp": 4.6,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T16:00Z",
    "t_jst": "12/20 01:00",
-   "wdir": 341,
-   "wspd": 6.0,
-   "north_comp": 5.9,
+   "wdir": 342,
+   "wspd": 5.5,
+   "north_comp": 5.4,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T17:00Z",
    "t_jst": "12/20 02:00",
-   "wdir": 353,
-   "wspd": 6.1,
+   "wdir": 346,
+   "wspd": 5.8,
    "north_comp": 5.6,
    "cls": "北風"
   },
@@ -163,9 +163,9 @@
   {
    "t_utc": "2026-12-19T19:00Z",
    "t_jst": "12/20 04:00",
-   "wdir": 355,
-   "wspd": 6.8,
-   "north_comp": 6.2,
+   "wdir": 348,
+   "wspd": 6.6,
+   "north_comp": 6.3,
    "cls": "北風"
   },
   {
@@ -179,31 +179,35 @@
   {
    "t_utc": "2026-12-19T21:00Z",
    "t_jst": "12/20 06:00",
-   "wdir": 2,
-   "wspd": 7.2,
-   "north_comp": 6.1,
+   "wdir": 358,
+   "wspd": 7.4,
+   "north_comp": 6.5,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-19T22:00Z",
    "t_jst": "12/20 07:00",
-   "wdir": 1,
-   "wspd": 8.0,
-   "north_comp": 6.9,
+   "wdir": 3,
+   "wspd": 7.8,
+   "north_comp": 6.5,
    "cls": "北風"
   }
  ],
- "errors": [
-  "MODEL: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "assessment": {
-  "current_cls": "北風",
-  "current_north_comp": 3.9,
+  "current_cls": "弱風",
+  "current_north_comp": 2.1,
   "metar_shift_last3h": null,
-  "model_flip": null,
-  "taf_flip": null,
-  "metar_age_min": 25
+  "model_flip": {
+   "time_jst": "12/19 21:00",
+   "to": "北風"
+  },
+  "taf_flip": {
+   "time_jst": "12/20 15:00",
+   "to": "北風"
+  },
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-19T12:25Z",
- "generated_at_jst": "12/19 21:25"
+ "generated_at_utc": "2026-12-19T12:40Z",
+ "generated_at_jst": "12/19 21:40"
 }
