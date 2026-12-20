@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-20T01:00Z",
+   "obs_jst": "12/20 10:00",
+   "raw": "METAR RJTT 200100Z 02017KT 9999 -RA FEW013 BKN030 07/05 Q1022 TEMPO FM0130 4000 -RA BR",
+   "wdir": 20,
+   "wspd": 17,
+   "wgst": null,
+   "north_comp": 10.9,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-20T00:30Z",
    "obs_jst": "12/20 09:30",
    "raw": "METAR RJTT 200030Z 03016KT 9999 -RA FEW015 BKN030 08/06 Q1022 TEMPO FM0130 4000 -RA BR",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 8.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-19T21:30Z",
-   "obs_jst": "12/20 06:30",
-   "raw": "METAR RJTT 192130Z 02013KT 9999 -RA FEW010 BKN030 09/06 Q1021 NOSIG",
-   "wdir": 20,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 8.4,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 192305Z 2000/2106 36018KT 6000 -RASN FEW008 BKN012 \n  TEMPO 2000/2004 4000 -RA BR FEW005 BKN008 \n  TEMPO 2004/2009 2000 RASN BR FEW005 BKN008 \n  TEMPO 2009/2015 4000 -RASN BR FEW005 BKN008 \n  TEMPO 2015/2021 3000 -SN BR FEW005 BKN008 \n  TEMPO 2021/2103 4000 -SNRA BR",
@@ -93,14 +93,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-20T00:00Z",
-   "t_jst": "12/20 09:00",
-   "wdir": 9,
-   "wspd": 8.9,
-   "north_comp": 6.9,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-20T01:00Z",
    "t_jst": "12/20 10:00",
@@ -180,19 +172,25 @@
    "wspd": 9.7,
    "north_comp": 8.2,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-20T11:00Z",
+   "t_jst": "12/20 20:00",
+   "wdir": 5,
+   "wspd": 9.8,
+   "north_comp": 8.0,
+   "cls": "北風"
   }
  ],
- "errors": [
-  "MODEL: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 8.0,
+  "current_north_comp": 10.9,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-20T00:55Z",
- "generated_at_jst": "12/20 09:55"
+ "generated_at_utc": "2026-12-20T01:10Z",
+ "generated_at_jst": "12/20 10:10"
 }
