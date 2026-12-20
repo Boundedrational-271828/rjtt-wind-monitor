@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-20T02:00Z",
+   "obs_jst": "12/20 11:00",
+   "raw": "METAR RJTT 200200Z 02018KT 9999 -RA FEW010 SCT015 BKN025 07/05 Q1021 TEMPO FEW010 BKN014",
+   "wdir": 20,
+   "wspd": 18,
+   "wgst": null,
+   "north_comp": 11.6,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-20T01:30Z",
    "obs_jst": "12/20 10:30",
    "raw": "METAR RJTT 200130Z 02015KT 9999 -RA FEW013 BKN025 07/05 Q1021 TEMPO FM0230 FEW010 BKN014",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 11.5,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-19T22:30Z",
-   "obs_jst": "12/20 07:30",
-   "raw": "METAR RJTT 192230Z 03015KT 9999 -RA FEW020 BKN030 09/05 Q1020 TEMPO FM0000 4000 -RA BR FEW005 BKN008",
-   "wdir": 30,
-   "wspd": 15,
-   "wgst": null,
-   "north_comp": 7.5,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 192305Z 2000/2106 36018KT 6000 -RASN FEW008 BKN012 \n  TEMPO 2000/2004 4000 -RA BR FEW005 BKN008 \n  TEMPO 2004/2009 2000 RASN BR FEW005 BKN008 \n  TEMPO 2009/2015 4000 -RASN BR FEW005 BKN008 \n  TEMPO 2015/2021 3000 -SN BR FEW005 BKN008 \n  TEMPO 2021/2103 4000 -SNRA BR",
@@ -93,14 +93,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-20T01:00Z",
-   "t_jst": "12/20 10:00",
-   "wdir": 17,
-   "wspd": 9.3,
-   "north_comp": 6.3,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-20T02:00Z",
    "t_jst": "12/20 11:00",
@@ -180,17 +172,25 @@
    "wspd": 9.8,
    "north_comp": 8.0,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-20T12:00Z",
+   "t_jst": "12/20 21:00",
+   "wdir": 359,
+   "wspd": 9.1,
+   "north_comp": 8.0,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 9.6,
+  "current_north_comp": 11.6,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-20T01:40Z",
- "generated_at_jst": "12/20 10:40"
+ "generated_at_utc": "2026-12-20T02:10Z",
+ "generated_at_jst": "12/20 11:10"
 }
