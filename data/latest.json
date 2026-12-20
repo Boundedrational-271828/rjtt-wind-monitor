@@ -193,15 +193,19 @@
    "cls": "北風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 403: Forbidden",
+  "TAF: HTTP Error 403: Forbidden",
+  "MODEL: HTTP Error 429: Too Many Requests"
+ ],
  "assessment": {
   "current_cls": "北風",
   "current_north_comp": 12.1,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 26
  },
- "generated_at_utc": "2026-12-20T18:10Z",
- "generated_at_jst": "12/21 03:10"
+ "generated_at_utc": "2026-12-20T18:25Z",
+ "generated_at_jst": "12/21 03:25"
 }
