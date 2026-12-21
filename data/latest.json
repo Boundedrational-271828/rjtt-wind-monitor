@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-21T05:30Z",
+   "obs_jst": "12/21 14:30",
+   "raw": "METAR RJTT 210530Z 03011KT 9999 FEW008 BKN009 BKN130 04/02 Q1021 BECMG FEW008 BKN020",
+   "wdir": 30,
+   "wspd": 11,
+   "wgst": null,
+   "north_comp": 5.5,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-21T05:00Z",
    "obs_jst": "12/21 14:00",
    "raw": "METAR RJTT 210500Z 02011KT 9999 FEW008 SCT009 BKN090 04/02 Q1021 NOSIG",
@@ -65,29 +75,19 @@
    "wgst": null,
    "north_comp": 8.4,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-21T02:00Z",
-   "obs_jst": "12/21 11:00",
-   "raw": "METAR RJTT 210200Z 01011KT 9999 -RA FEW007 BKN009 BKN050 04/02 Q1022 NOSIG",
-   "wdir": 10,
-   "wspd": 11,
-   "wgst": null,
-   "north_comp": 8.4,
-   "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 202305Z 2100/2206 36014KT 7000 -RASN FEW008 BKN015 \n  TEMPO 2100/2103 3000 -RASN BR FEW005 BKN008 \n  TEMPO 2103/2106 4000 -RA BR FEW005 BKN008 \n  BECMG 2203/2206 03004KT",
+ "taf_raw": "TAF RJTT 210505Z 2106/2212 36012KT 9999 FEW012 BKN020 \n  TEMPO 2106/2107 FEW005 BKN008 \n  BECMG 2203/2206 08005KT \n  BECMG 2209/2212 01006KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/21 09:00",
-   "to_jst": "12/22 15:00",
-   "from_utc": "2026-12-21T00:00Z",
+   "from_jst": "12/21 15:00",
+   "to_jst": "12/22 21:00",
+   "from_utc": "2026-12-21T06:00Z",
    "wdir": 360,
-   "wspd": 14,
+   "wspd": 12,
    "wgst": null,
-   "north_comp": 12.1,
+   "north_comp": 10.4,
    "cls": "北風"
   },
   {
@@ -95,11 +95,22 @@
    "from_jst": "12/22 12:00",
    "to_jst": "12/22 15:00",
    "from_utc": "2026-12-22T03:00Z",
-   "wdir": 30,
-   "wspd": 4,
+   "wdir": 80,
+   "wspd": 5,
    "wgst": null,
-   "north_comp": 2.0,
+   "north_comp": -1.7,
    "cls": "弱風"
+  },
+  {
+   "change": "BECMG",
+   "from_jst": "12/22 18:00",
+   "to_jst": "12/22 21:00",
+   "from_utc": "2026-12-22T09:00Z",
+   "wdir": 10,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 4.6,
+   "cls": "北風"
   }
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
@@ -196,12 +207,12 @@
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 7.1,
+  "current_north_comp": 5.5,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-21T05:25Z",
- "generated_at_jst": "12/21 14:25"
+ "generated_at_utc": "2026-12-21T05:40Z",
+ "generated_at_jst": "12/21 14:40"
 }
