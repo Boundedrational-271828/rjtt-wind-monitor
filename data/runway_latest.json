@@ -14,18 +14,6 @@
  },
  "recent": [
   {
-   "obs_utc": "2026-12-20T20:00Z",
-   "obs_jst": "12/21 05:00",
-   "ops": "北風",
-   "period": "深夜早朝",
-   "route": "",
-   "weather": "",
-   "ldg": "34R",
-   "dep": "05",
-   "code": "non",
-   "raw": "ILS Y RWY34R LDG RWY 34R DEP RWY 05"
-  },
-  {
    "obs_utc": "2026-12-20T20:30Z",
    "obs_jst": "12/21 05:30",
    "ops": "北風",
@@ -184,5 +172,5 @@
  ],
  "flips_72h": [],
  "errors": [],
- "fetched_at_utc": "2026-12-21T02:00Z"
+ "fetched_at_utc": "2026-12-21T02:10Z"
 }
