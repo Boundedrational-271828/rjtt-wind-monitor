@@ -118,9 +118,9 @@
   {
    "t_utc": "2026-12-21T23:00Z",
    "t_jst": "12/22 08:00",
-   "wdir": 321,
-   "wspd": 4.0,
-   "north_comp": 4.0,
+   "wdir": 326,
+   "wspd": 4.5,
+   "north_comp": 4.5,
    "cls": "北風"
   },
   {
@@ -134,72 +134,72 @@
   {
    "t_utc": "2026-12-22T01:00Z",
    "t_jst": "12/22 10:00",
-   "wdir": 332,
-   "wspd": 4.2,
-   "north_comp": 4.2,
+   "wdir": 335,
+   "wspd": 3.7,
+   "north_comp": 3.7,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-22T02:00Z",
    "t_jst": "12/22 11:00",
-   "wdir": 340,
-   "wspd": 3.9,
-   "north_comp": 3.8,
+   "wdir": 343,
+   "wspd": 3.3,
+   "north_comp": 3.2,
    "cls": "北風"
   },
   {
    "t_utc": "2026-12-22T03:00Z",
    "t_jst": "12/22 12:00",
-   "wdir": 348,
-   "wspd": 2.8,
-   "north_comp": 2.7,
+   "wdir": 353,
+   "wspd": 3.1,
+   "north_comp": 2.9,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-22T04:00Z",
    "t_jst": "12/22 13:00",
-   "wdir": 10,
-   "wspd": 2.2,
-   "north_comp": 1.7,
+   "wdir": 9,
+   "wspd": 2.4,
+   "north_comp": 1.9,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-22T05:00Z",
    "t_jst": "12/22 14:00",
-   "wdir": 45,
+   "wdir": 37,
    "wspd": 1.9,
-   "north_comp": 0.5,
+   "north_comp": 0.7,
    "cls": "弱風"
   },
   {
    "t_utc": "2026-12-22T06:00Z",
    "t_jst": "12/22 15:00",
+   "wdir": 53,
+   "wspd": 1.9,
+   "north_comp": 0.2,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-22T07:00Z",
+   "t_jst": "12/22 16:00",
    "wdir": 63,
    "wspd": 2.2,
    "north_comp": -0.1,
    "cls": "弱風"
   },
   {
-   "t_utc": "2026-12-22T07:00Z",
-   "t_jst": "12/22 16:00",
+   "t_utc": "2026-12-22T08:00Z",
+   "t_jst": "12/22 17:00",
    "wdir": 66,
    "wspd": 2.3,
    "north_comp": -0.2,
    "cls": "弱風"
   },
   {
-   "t_utc": "2026-12-22T08:00Z",
-   "t_jst": "12/22 17:00",
-   "wdir": 67,
-   "wspd": 2.5,
-   "north_comp": -0.3,
-   "cls": "弱風"
-  },
-  {
    "t_utc": "2026-12-22T09:00Z",
    "t_jst": "12/22 18:00",
-   "wdir": 55,
-   "wspd": 3.1,
+   "wdir": 52,
+   "wspd": 2.2,
    "north_comp": 0.3,
    "cls": "弱風"
   }
@@ -211,8 +211,8 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 11
+  "metar_age_min": 25
  },
- "generated_at_utc": "2026-12-21T23:10Z",
- "generated_at_jst": "12/22 08:10"
+ "generated_at_utc": "2026-12-21T23:25Z",
+ "generated_at_jst": "12/22 08:25"
 }
