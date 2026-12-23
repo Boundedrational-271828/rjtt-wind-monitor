@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-23T16:30Z",
+   "obs_jst": "12/24 01:30",
+   "raw": "METAR RJTT 231630Z 31006KT 6000 RA FEW010 BKN035 07/05 Q1022 BECMG 36018KT TEMPO 3000 RA BR",
+   "wdir": 310,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": 5.6,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-23T16:00Z",
    "obs_jst": "12/24 01:00",
    "raw": "METAR RJTT 231600Z 33012KT 6000 RA FEW009 BKN035 BKN040 07/05 Q1022 TEMPO 3000 RA BR",
@@ -64,16 +74,6 @@
    "wspd": 14,
    "wgst": null,
    "north_comp": 13.8,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-23T13:00Z",
-   "obs_jst": "12/23 22:00",
-   "raw": "METAR RJTT 231300Z 32010KT 9999 -RA SCT028 BKN060 08/03 Q1024 NOSIG",
-   "wdir": 320,
-   "wspd": 10,
-   "wgst": null,
-   "north_comp": 9.8,
    "cls": "北風"
   }
  ],
@@ -204,17 +204,15 @@
    "cls": "弱風"
   }
  ],
- "errors": [
-  "METAR: HTTP Error 502: Bad Gateway"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 12.0,
+  "current_north_comp": 5.6,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 26
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-23T16:25Z",
- "generated_at_jst": "12/24 01:25"
+ "generated_at_utc": "2026-12-23T16:40Z",
+ "generated_at_jst": "12/24 01:40"
 }
