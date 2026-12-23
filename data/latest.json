@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-23T18:00Z",
+   "obs_jst": "12/24 03:00",
+   "raw": "METAR RJTT 231800Z 33014KT 7000 RA FEW010 BKN060 07/05 Q1020 TEMPO 3000 RA BR",
+   "wdir": 330,
+   "wspd": 14,
+   "wgst": null,
+   "north_comp": 14.0,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-23T17:30Z",
    "obs_jst": "12/24 02:30",
    "raw": "METAR RJTT 231730Z 33013KT 7000 RA FEW010 BKN044 07/05 Q1021 TEMPO 3000 RA BR",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 15.8,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-23T14:30Z",
-   "obs_jst": "12/23 23:30",
-   "raw": "METAR RJTT 231430Z 33016KT 9000 -RA BKN035 08/06 Q1023 TEMPO FM1530 4000 RA BR",
-   "wdir": 330,
-   "wspd": 16,
-   "wgst": null,
-   "north_comp": 16.0,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 231705Z 2318/2500 35018KT 6000 -RA FEW005 BKN012 \n  TEMPO 2318/2321 3000 RA BR FEW003 BKN005 \n  TEMPO 2321/2323 FEW005 BKN008 \n  BECMG 2321/2323 33008KT \n  BECMG 2400/2402 22004KT \n  BECMG 2406/2409 35010KT",
@@ -126,14 +126,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-23T17:00Z",
-   "t_jst": "12/24 02:00",
-   "wdir": 346,
-   "wspd": 10.6,
-   "north_comp": 10.2,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-23T18:00Z",
    "t_jst": "12/24 03:00",
@@ -213,17 +205,25 @@
    "wspd": 1.4,
    "north_comp": 0.9,
    "cls": "弱風"
+  },
+  {
+   "t_utc": "2026-12-24T04:00Z",
+   "t_jst": "12/24 13:00",
+   "wdir": 284,
+   "wspd": 1.6,
+   "north_comp": 1.1,
+   "cls": "弱風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 13.0,
+  "current_north_comp": 14.0,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-23T17:40Z",
- "generated_at_jst": "12/24 02:40"
+ "generated_at_utc": "2026-12-23T18:10Z",
+ "generated_at_jst": "12/24 03:10"
 }
