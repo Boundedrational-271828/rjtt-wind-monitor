@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-23T20:30Z",
+   "obs_jst": "12/24 05:30",
+   "raw": "METAR RJTT 232030Z 33013KT 9000 -RA FEW008 BKN060 08/06 Q1018 TEMPO 4000 RA BR",
+   "wdir": 330,
+   "wspd": 13,
+   "wgst": null,
+   "north_comp": 13.0,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-23T20:00Z",
    "obs_jst": "12/24 05:00",
    "raw": "METAR RJTT 232000Z 33014KT 9999 -RA FEW010 BKN060 08/06 Q1018 TEMPO 4000 RA BR",
@@ -60,16 +70,6 @@
    "obs_utc": "2026-12-23T17:30Z",
    "obs_jst": "12/24 02:30",
    "raw": "METAR RJTT 231730Z 33013KT 7000 RA FEW010 BKN044 07/05 Q1021 TEMPO 3000 RA BR",
-   "wdir": 330,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 13.0,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-23T17:00Z",
-   "obs_jst": "12/24 02:00",
-   "raw": "METAR RJTT 231700Z 33013KT 6000 RA FEW008 BKN045 07/05 Q1022 TEMPO 3000 RA BR",
    "wdir": 330,
    "wspd": 13,
    "wgst": null,
@@ -215,17 +215,15 @@
    "cls": "弱風"
   }
  ],
- "errors": [
-  "MODEL: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 14.0,
+  "current_north_comp": 13.0,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 26
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-23T20:25Z",
- "generated_at_jst": "12/24 05:25"
+ "generated_at_utc": "2026-12-23T20:40Z",
+ "generated_at_jst": "12/24 05:40"
 }
