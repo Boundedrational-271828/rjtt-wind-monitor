@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-24T00:00Z",
+   "obs_jst": "12/24 09:00",
+   "raw": "METAR RJTT 240000Z 27005KT 240V310 9999 FEW015 BKN050 09/07 Q1018 NOSIG",
+   "wdir": 270,
+   "wspd": 5,
+   "wgst": null,
+   "north_comp": 2.5,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-23T23:30Z",
    "obs_jst": "12/24 08:30",
    "raw": "METAR RJTT 232330Z 33004KT 9999 FEW015 BKN050 09/06 Q1018 NOSIG",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 13.2,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-23T20:30Z",
-   "obs_jst": "12/24 05:30",
-   "raw": "METAR RJTT 232030Z 33013KT 9000 -RA FEW008 BKN060 08/06 Q1018 TEMPO 4000 RA BR",
-   "wdir": 330,
-   "wspd": 13,
-   "wgst": null,
-   "north_comp": 13.0,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 232305Z 2400/2506 34006KT 9999 FEW020 SCT050 \n  BECMG 2400/2402 20004KT \n  BECMG 2406/2408 32006KT \n  TEMPO 2500/2503 FEW005 BKN008 \n  TEMPO 2503/2506 4000 RA BR FEW005 BKN008",
@@ -115,14 +115,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-23T23:00Z",
-   "t_jst": "12/24 08:00",
-   "wdir": 329,
-   "wspd": 3.4,
-   "north_comp": 3.4,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-24T00:00Z",
    "t_jst": "12/24 09:00",
@@ -202,17 +194,31 @@
    "wspd": 4.3,
    "north_comp": 4.0,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-24T10:00Z",
+   "t_jst": "12/24 19:00",
+   "wdir": 352,
+   "wspd": 6.9,
+   "north_comp": 6.4,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
-  "current_cls": "北風",
-  "current_north_comp": 4.0,
+  "current_cls": "弱風",
+  "current_north_comp": 2.5,
   "metar_shift_last3h": null,
-  "model_flip": null,
-  "taf_flip": null,
+  "model_flip": {
+   "time_jst": "12/24 18:00",
+   "to": "北風"
+  },
+  "taf_flip": {
+   "time_jst": "12/24 15:00",
+   "to": "北風"
+  },
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-23T23:40Z",
- "generated_at_jst": "12/24 08:40"
+ "generated_at_utc": "2026-12-24T00:10Z",
+ "generated_at_jst": "12/24 09:10"
 }
