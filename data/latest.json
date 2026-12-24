@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-24T16:30Z",
+   "obs_jst": "12/25 01:30",
+   "raw": "METAR RJTT 241630Z 03007KT 9999 FEW030 BKN060 11/01 Q1020 NOSIG",
+   "wdir": 30,
+   "wspd": 7,
+   "wgst": null,
+   "north_comp": 3.5,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-24T16:00Z",
    "obs_jst": "12/25 01:00",
    "raw": "METAR RJTT 241600Z 36007KT 9999 BKN050 11/02 Q1021 NOSIG",
@@ -64,16 +74,6 @@
    "wspd": 11,
    "wgst": null,
    "north_comp": 9.5,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-24T13:00Z",
-   "obs_jst": "12/24 22:00",
-   "raw": "METAR RJTT 241300Z 01011KT CAVOK 12/02 Q1022 NOSIG",
-   "wdir": 10,
-   "wspd": 11,
-   "wgst": null,
-   "north_comp": 8.4,
    "cls": "北風"
   }
  ],
@@ -182,17 +182,15 @@
    "cls": "北風"
   }
  ],
- "errors": [
-  "METAR: HTTP Error 504: Gateway Time-out"
- ],
+ "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 6.1,
+  "current_north_comp": 3.5,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 41
+  "metar_age_min": 26
  },
- "generated_at_utc": "2026-12-24T16:40Z",
- "generated_at_jst": "12/25 01:40"
+ "generated_at_utc": "2026-12-24T16:55Z",
+ "generated_at_jst": "12/25 01:55"
 }
