@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-24T12:00Z",
-  "obs_jst": "12/24 21:00",
+  "obs_utc": "2026-12-24T13:00Z",
+  "obs_jst": "12/24 22:00",
   "ops": "北風",
   "period": "日中",
   "route": "従来",
@@ -13,42 +13,6 @@
   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-24T06:30Z",
-   "obs_jst": "12/24 15:30",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi2",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-24T06:52Z",
-   "obs_jst": "12/24 15:52",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi2",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-24T07:00Z",
-   "obs_jst": "12/24 16:00",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi2",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
   {
    "obs_utc": "2026-12-24T07:13Z",
    "obs_jst": "12/24 16:13",
@@ -180,9 +144,33 @@
    "dep": "05/34R",
    "code": "dnfi1",
    "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-24T12:30Z",
+   "obs_jst": "12/24 21:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfi1",
+   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-24T13:00Z",
+   "obs_jst": "12/24 22:00",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfi1",
+   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
   }
  ],
  "flips_72h": [],
  "errors": [],
- "fetched_at_utc": "2026-12-24T12:11Z"
+ "fetched_at_utc": "2026-12-24T13:10Z"
 }
