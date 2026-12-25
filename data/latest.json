@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-25T00:00Z",
+   "obs_jst": "12/25 09:00",
+   "raw": "METAR RJTT 250000Z 35011KT 7000 -RA SCT025 BKN050 07/06 Q1016 TEMPO FM0100 4000 -RA BR FEW005 BKN008",
+   "wdir": 350,
+   "wspd": 11,
+   "wgst": null,
+   "north_comp": 10.3,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-24T23:30Z",
    "obs_jst": "12/25 08:30",
    "raw": "METAR RJTT 242330Z 32013KT 8000 -RA FEW025 BKN030 06/05 Q1017 TEMPO 4000 -RA BR FEW005 BKN008",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 15.0,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-24T20:30Z",
-   "obs_jst": "12/25 05:30",
-   "raw": "METAR RJTT 242030Z 32012KT 9999 -RA FEW020 BKN050 08/04 Q1018 NOSIG",
-   "wdir": 320,
-   "wspd": 12,
-   "wgst": null,
-   "north_comp": 11.8,
-   "cls": "北風"
   }
  ],
  "taf_raw": "TAF RJTT 242305Z 2500/2606 35010KT 8000 -RA FEW008 BKN015 \n  TEMPO 2500/2504 4000 -RA BR FEW005 BKN008 \n  TEMPO 2504/2508 3000 RA BR FEW003 BKN005 \n  TEMPO 2508/2515 4000 BR FEW003 BKN005 \n  TEMPO 2515/2518 2000 BR FEW003 BKN005 \n  BECMG 2518/2521 33022KT \n  TEMPO 2518/2600 33025G35KT",
@@ -115,14 +115,6 @@
  ],
  "model_source": "Open-Meteo JMA (MSM/GSM)",
  "model_hourly": [
-  {
-   "t_utc": "2026-12-24T23:00Z",
-   "t_jst": "12/25 08:00",
-   "wdir": 336,
-   "wspd": 6.8,
-   "north_comp": 6.8,
-   "cls": "北風"
-  },
   {
    "t_utc": "2026-12-25T00:00Z",
    "t_jst": "12/25 09:00",
@@ -202,17 +194,25 @@
    "wspd": 3.6,
    "north_comp": 3.5,
    "cls": "北風"
+  },
+  {
+   "t_utc": "2026-12-25T10:00Z",
+   "t_jst": "12/25 19:00",
+   "wdir": 340,
+   "wspd": 3.9,
+   "north_comp": 3.8,
+   "cls": "北風"
   }
  ],
  "errors": [],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 12.8,
+  "current_north_comp": 10.3,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-24T23:40Z",
- "generated_at_jst": "12/25 08:40"
+ "generated_at_utc": "2026-12-25T00:10Z",
+ "generated_at_jst": "12/25 09:10"
 }
