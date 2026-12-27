@@ -77,24 +77,24 @@
    "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 271105Z 2712/2818 31006KT 9999 FEW030 \n  BECMG 2800/2803 21014KT \n  BECMG 2812/2815 28006KT",
+ "taf_raw": "TAF RJTT 271705Z 2718/2900 32004KT 9999 FEW030 \n  BECMG 2723/2801 21014KT \n  BECMG 2812/2815 29008KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/27 21:00",
-   "to_jst": "12/29 03:00",
-   "from_utc": "2026-12-27T12:00Z",
-   "wdir": 310,
-   "wspd": 6,
+   "from_jst": "12/28 03:00",
+   "to_jst": "12/29 09:00",
+   "from_utc": "2026-12-27T18:00Z",
+   "wdir": 320,
+   "wspd": 4,
    "wgst": null,
-   "north_comp": 5.6,
+   "north_comp": 3.9,
    "cls": "北風"
   },
   {
    "change": "BECMG",
-   "from_jst": "12/28 09:00",
-   "to_jst": "12/28 12:00",
-   "from_utc": "2026-12-28T00:00Z",
+   "from_jst": "12/28 08:00",
+   "to_jst": "12/28 10:00",
+   "from_utc": "2026-12-27T23:00Z",
    "wdir": 210,
    "wspd": 14,
    "wgst": null,
@@ -106,10 +106,10 @@
    "from_jst": "12/28 21:00",
    "to_jst": "12/29 00:00",
    "from_utc": "2026-12-28T12:00Z",
-   "wdir": 280,
-   "wspd": 6,
+   "wdir": 290,
+   "wspd": 8,
    "wgst": null,
-   "north_comp": 3.9,
+   "north_comp": 6.1,
    "cls": "北風"
   }
  ],
@@ -211,11 +211,11 @@
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": {
-   "time_jst": "12/28 09:00",
+   "time_jst": "12/28 08:00",
    "to": "南風"
   },
-  "metar_age_min": 25
+  "metar_age_min": 41
  },
- "generated_at_utc": "2026-12-27T17:25Z",
- "generated_at_jst": "12/28 02:25"
+ "generated_at_utc": "2026-12-27T17:40Z",
+ "generated_at_jst": "12/28 02:40"
 }
