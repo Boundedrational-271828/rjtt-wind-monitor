@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-28T10:30Z",
+   "obs_jst": "12/28 19:30",
+   "raw": "METAR RJTT 281030Z 26008KT 220V310 CAVOK 08/M02 Q1016 NOSIG",
+   "wdir": 260,
+   "wspd": 8,
+   "wgst": null,
+   "north_comp": 2.7,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-28T10:00Z",
    "obs_jst": "12/28 19:00",
    "raw": "METAR RJTT 281000Z 25006KT 220V310 CAVOK 09/M03 Q1016 NOSIG",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": 3.2,
    "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-28T07:00Z",
-   "obs_jst": "12/28 16:00",
-   "raw": "METAR RJTT 280700Z 26006KT 210V290 9999 FEW030 10/M06 Q1015 BECMG 22008KT",
-   "wdir": 260,
-   "wspd": 6,
-   "wgst": null,
-   "north_comp": 2.1,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF AMD RJTT 280736Z 2807/2912 30004KT 9999 FEW030",
@@ -185,12 +185,12 @@
  "errors": [],
  "assessment": {
   "current_cls": "弱風",
-  "current_north_comp": 1.0,
+  "current_north_comp": 2.7,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-28T10:10Z",
- "generated_at_jst": "12/28 19:10"
+ "generated_at_utc": "2026-12-28T10:40Z",
+ "generated_at_jst": "12/28 19:40"
 }
