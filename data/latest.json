@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-28T11:30Z",
+   "obs_jst": "12/28 20:30",
+   "raw": "METAR RJTT 281130Z 26007KT 230V300 CAVOK 06/M03 Q1017 NOSIG",
+   "wdir": 260,
+   "wspd": 7,
+   "wgst": null,
+   "north_comp": 2.4,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2026-12-28T11:00Z",
    "obs_jst": "12/28 20:00",
    "raw": "METAR RJTT 281100Z 26006KT CAVOK 07/M03 Q1016 NOSIG",
@@ -65,29 +75,41 @@
    "wgst": null,
    "north_comp": 1.9,
    "cls": "弱風"
-  },
-  {
-   "obs_utc": "2026-12-28T08:00Z",
-   "obs_jst": "12/28 17:00",
-   "raw": "METAR RJTT 280800Z VRB01KT 9999 FEW030 10/M05 Q1015 BECMG 30005KT",
-   "wdir": "VRB",
-   "wspd": 1,
-   "wgst": null,
-   "north_comp": 0.0,
-   "cls": "弱風"
   }
  ],
- "taf_raw": "TAF AMD RJTT 280736Z 2807/2912 30004KT 9999 FEW030",
+ "taf_raw": "TAF RJTT 281105Z 2812/2918 28006KT 9999 FEW030 \n  BECMG 2900/2903 08006KT \n  BECMG 2906/2909 33010KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/28 16:00",
-   "to_jst": "12/29 21:00",
-   "from_utc": "2026-12-28T07:00Z",
-   "wdir": 300,
-   "wspd": 4,
+   "from_jst": "12/28 21:00",
+   "to_jst": "12/30 03:00",
+   "from_utc": "2026-12-28T12:00Z",
+   "wdir": 280,
+   "wspd": 6,
    "wgst": null,
-   "north_comp": 3.5,
+   "north_comp": 3.9,
+   "cls": "北風"
+  },
+  {
+   "change": "BECMG",
+   "from_jst": "12/29 09:00",
+   "to_jst": "12/29 12:00",
+   "from_utc": "2026-12-29T00:00Z",
+   "wdir": 80,
+   "wspd": 6,
+   "wgst": null,
+   "north_comp": -2.1,
+   "cls": "弱風"
+  },
+  {
+   "change": "BECMG",
+   "from_jst": "12/29 15:00",
+   "to_jst": "12/29 18:00",
+   "from_utc": "2026-12-29T06:00Z",
+   "wdir": 330,
+   "wspd": 10,
+   "wgst": null,
+   "north_comp": 10.0,
    "cls": "北風"
   }
  ],
@@ -185,12 +207,15 @@
  "errors": [],
  "assessment": {
   "current_cls": "弱風",
-  "current_north_comp": 2.1,
+  "current_north_comp": 2.4,
   "metar_shift_last3h": null,
   "model_flip": null,
-  "taf_flip": null,
+  "taf_flip": {
+   "time_jst": "12/29 15:00",
+   "to": "北風"
+  },
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-28T11:10Z",
- "generated_at_jst": "12/28 20:10"
+ "generated_at_utc": "2026-12-28T11:40Z",
+ "generated_at_jst": "12/28 20:40"
 }
