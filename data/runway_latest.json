@@ -1,42 +1,18 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2026-12-28T05:00Z",
-  "obs_jst": "12/28 14:00",
-  "ops": "北風",
+  "obs_utc": "2026-12-28T06:00Z",
+  "obs_jst": "12/28 15:00",
+  "ops": "南風",
   "period": "日中",
-  "route": "従来",
+  "route": "新経路",
   "weather": "好天",
-  "ldg": "34L/34R",
-  "dep": "05/34R",
-  "code": "dnfi1",
-  "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  "ldg": "16L/16R",
+  "dep": "22/16R",
+  "code": "dsfi2",
+  "raw": "RNP RWY16L/RNP RWY16R LDG RWY 16L/16R DEP RWY 22/16R"
  },
  "recent": [
-  {
-   "obs_utc": "2026-12-27T23:30Z",
-   "obs_jst": "12/28 08:30",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi2",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2026-12-28T00:00Z",
-   "obs_jst": "12/28 09:00",
-   "ops": "北風",
-   "period": "日中",
-   "route": "新経路",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi2",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
   {
    "obs_utc": "2026-12-28T00:30Z",
    "obs_jst": "12/28 09:30",
@@ -156,6 +132,30 @@
    "dep": "05/34R",
    "code": "dnfi1",
    "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-28T05:30Z",
+   "obs_jst": "12/28 14:30",
+   "ops": "北風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天",
+   "ldg": "34L/34R",
+   "dep": "05/34R",
+   "code": "dnfi1",
+   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
+  },
+  {
+   "obs_utc": "2026-12-28T06:00Z",
+   "obs_jst": "12/28 15:00",
+   "ops": "南風",
+   "period": "日中",
+   "route": "新経路",
+   "weather": "好天",
+   "ldg": "16L/16R",
+   "dep": "22/16R",
+   "code": "dsfi2",
+   "raw": "RNP RWY16L/RNP RWY16R LDG RWY 16L/16R DEP RWY 22/16R"
   }
  ],
  "flips_72h": [
@@ -186,8 +186,15 @@
    "prev_jst": "12/28 13:00",
    "from": "南風",
    "to": "北風"
+  },
+  {
+   "obs_utc": "2026-12-28T06:00Z",
+   "obs_jst": "12/28 15:00",
+   "prev_jst": "12/28 14:30",
+   "from": "北風",
+   "to": "南風"
   }
  ],
  "errors": [],
- "fetched_at_utc": "2026-12-28T05:10Z"
+ "fetched_at_utc": "2026-12-28T06:10Z"
 }
