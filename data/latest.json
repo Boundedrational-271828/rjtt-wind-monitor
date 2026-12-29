@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-29T22:30Z",
+   "obs_jst": "12/30 07:30",
+   "raw": "METAR RJTT 292230Z 01012KT 9999 FEW030 06/M01 Q1022 NOSIG",
+   "wdir": 10,
+   "wspd": 12,
+   "wgst": null,
+   "north_comp": 9.2,
+   "cls": "北風"
+  },
+  {
    "obs_utc": "2026-12-29T22:00Z",
    "obs_jst": "12/30 07:00",
    "raw": "METAR RJTT 292200Z 01011KT 9999 FEW030 06/M01 Q1022 NOSIG",
@@ -64,16 +74,6 @@
    "wspd": 12,
    "wgst": null,
    "north_comp": 10.4,
-   "cls": "北風"
-  },
-  {
-   "obs_utc": "2026-12-29T19:00Z",
-   "obs_jst": "12/30 04:00",
-   "raw": "METAR RJTT 291900Z 35016KT CAVOK 07/M02 Q1020 NOSIG",
-   "wdir": 350,
-   "wspd": 16,
-   "wgst": null,
-   "north_comp": 15.0,
    "cls": "北風"
   }
  ],
@@ -205,16 +205,16 @@
   }
  ],
  "errors": [
-  "TAF: HTTP Error 502: Bad Gateway"
+  "MODEL: HTTP Error 429: Too Many Requests"
  ],
  "assessment": {
   "current_cls": "北風",
-  "current_north_comp": 8.4,
+  "current_north_comp": 9.2,
   "metar_shift_last3h": null,
   "model_flip": null,
   "taf_flip": null,
-  "metar_age_min": 25
+  "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-29T22:25Z",
- "generated_at_jst": "12/30 07:25"
+ "generated_at_utc": "2026-12-29T22:40Z",
+ "generated_at_jst": "12/30 07:40"
 }
