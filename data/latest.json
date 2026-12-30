@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2026-12-30T13:30Z",
+   "obs_jst": "12/30 22:30",
+   "raw": "METAR RJTT 301330Z 09007KT 9999 BKN050 09/M02 Q1023 BECMG TL1430 01008KT",
+   "wdir": 90,
+   "wspd": 7,
+   "wgst": null,
+   "north_comp": -3.5,
+   "cls": "南風"
+  },
+  {
    "obs_utc": "2026-12-30T13:00Z",
    "obs_jst": "12/30 22:00",
    "raw": "METAR RJTT 301300Z 09007KT 9999 BKN045 09/M01 Q1023 BECMG TL1400 01008KT",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": -7.8,
    "cls": "南風"
-  },
-  {
-   "obs_utc": "2026-12-30T10:00Z",
-   "obs_jst": "12/30 19:00",
-   "raw": "METAR RJTT 301000Z 06007KT 030V130 9999 BKN045 09/M01 Q1023 NOSIG",
-   "wdir": 60,
-   "wspd": 7,
-   "wgst": null,
-   "north_comp": -0.0,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF RJTT 301105Z 3012/3118 08008KT 9999 FEW015 BKN030 \n  BECMG 3012/3014 35010KT \n  BECMG 3103/3106 20006KT \n  BECMG 3109/3112 35012KT \n  TEMPO 3112/3115 FEW003 BKN008 \n  TEMPO 3115/3118 4000 RA BR FEW003 BKN008",
@@ -230,6 +230,6 @@
   },
   "metar_age_min": 11
  },
- "generated_at_utc": "2026-12-30T13:10Z",
- "generated_at_jst": "12/30 22:10"
+ "generated_at_utc": "2026-12-30T13:40Z",
+ "generated_at_jst": "12/30 22:40"
 }
