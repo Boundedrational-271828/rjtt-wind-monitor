@@ -77,13 +77,13 @@
    "cls": "北風"
   }
  ],
- "taf_raw": "TAF RJTT 310505Z 3106/0112 35012KT 6000 -RA FEW005 BKN012 \n  TEMPO 3109/3111 FEW003 BKN008 \n  TEMPO 3111/3115 4000 RA BR FEW003 BKN008 \n  TEMPO 3115/3118 FEW003 BKN008 \n  BECMG 3121/0100 20006KT \n  BECMG 0100/0103 22020KT \n  TEMPO 0100/0103 22025G35KT \n  BECMG 0103/0106 30020KT \n  TEMPO 0103/0109 34028G38KT",
+ "taf_raw": "TAF AMD RJTT 310832Z 3108/0112 35012KT 6000 -RA FEW008 BKN015 \n  TEMPO 3112/3115 4000 RA BR FEW003 BKN008 \n  BECMG 3121/0100 20006KT \n  BECMG 0100/0103 22020KT \n  TEMPO 0100/0103 22025G35KT \n  BECMG 0103/0106 30020KT \n  TEMPO 0103/0109 34028G38KT",
  "taf_groups": [
   {
    "change": "基本",
-   "from_jst": "12/31 15:00",
+   "from_jst": "12/31 17:00",
    "to_jst": "01/01 21:00",
-   "from_utc": "2026-12-31T06:00Z",
+   "from_utc": "2026-12-31T08:00Z",
    "wdir": 350,
    "wspd": 12,
    "wgst": null,
@@ -247,8 +247,8 @@
    "time_jst": "01/01 06:00",
    "to": "南風"
   },
-  "metar_age_min": 11
+  "metar_age_min": 26
  },
- "generated_at_utc": "2026-12-31T08:40Z",
- "generated_at_jst": "12/31 17:40"
+ "generated_at_utc": "2026-12-31T08:55Z",
+ "generated_at_jst": "12/31 17:55"
 }
