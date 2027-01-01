@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2027-01-01T17:00Z",
-  "obs_jst": "01/02 02:00",
+  "obs_utc": "2027-01-01T18:00Z",
+  "obs_jst": "01/02 03:00",
   "ops": "北風",
   "period": "深夜早朝",
   "route": "",
@@ -13,54 +13,6 @@
   "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
  },
  "recent": [
-  {
-   "obs_utc": "2027-01-01T11:30Z",
-   "obs_jst": "01/01 20:30",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi1",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2027-01-01T11:51Z",
-   "obs_jst": "01/01 20:51",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi1",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2027-01-01T12:00Z",
-   "obs_jst": "01/01 21:00",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi1",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
-  {
-   "obs_utc": "2027-01-01T12:09Z",
-   "obs_jst": "01/01 21:09",
-   "ops": "北風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "34L/34R",
-   "dep": "05/34R",
-   "code": "dnfi1",
-   "raw": "ILS X RWY34L/HIGHWAY VSL RWY34R LDG RWY 34L/34R DEP RWY 05/34R"
-  },
   {
    "obs_utc": "2027-01-01T12:30Z",
    "obs_jst": "01/01 21:30",
@@ -180,6 +132,30 @@
    "dep": "05",
    "code": "non",
    "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
+  },
+  {
+   "obs_utc": "2027-01-01T17:30Z",
+   "obs_jst": "01/02 02:30",
+   "ops": "北風",
+   "period": "深夜早朝",
+   "route": "",
+   "weather": "",
+   "ldg": "34L",
+   "dep": "05",
+   "code": "non",
+   "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
+  },
+  {
+   "obs_utc": "2027-01-01T18:00Z",
+   "obs_jst": "01/02 03:00",
+   "ops": "北風",
+   "period": "深夜早朝",
+   "route": "",
+   "weather": "",
+   "ldg": "34L",
+   "dep": "05",
+   "code": "non",
+   "raw": "ILS Y RWY34L LDG RWY 34L DEP RWY 05"
   }
  ],
  "flips_72h": [
@@ -199,5 +175,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2027-01-01T17:10Z"
+ "fetched_at_utc": "2027-01-01T18:10Z"
 }
