@@ -7,6 +7,16 @@
  },
  "metar_recent": [
   {
+   "obs_utc": "2027-01-02T10:00Z",
+   "obs_jst": "01/02 19:00",
+   "raw": "METAR RJTT 021000Z 24018KT 9999 FEW030 06/M05 Q1007 NOSIG",
+   "wdir": 240,
+   "wspd": 18,
+   "wgst": null,
+   "north_comp": 0.0,
+   "cls": "弱風"
+  },
+  {
    "obs_utc": "2027-01-02T09:30Z",
    "obs_jst": "01/02 18:30",
    "raw": "METAR RJTT 020930Z 25016KT 9999 FEW030 07/M05 Q1007 NOSIG",
@@ -65,16 +75,6 @@
    "wgst": null,
    "north_comp": -3.3,
    "cls": "南風"
-  },
-  {
-   "obs_utc": "2027-01-02T06:30Z",
-   "obs_jst": "01/02 15:30",
-   "raw": "METAR RJTT 020630Z 23016G27KT 9999 FEW030 09/M05 Q1005 NOSIG",
-   "wdir": 230,
-   "wspd": 16,
-   "wgst": 27,
-   "north_comp": -2.8,
-   "cls": "弱風"
   }
  ],
  "taf_raw": "TAF RJTT 020505Z 0206/0312 23018KT 9999 FEW030 \n  TEMPO 0206/0210 23022G32KT \n  BECMG 0213/0215 25010KT \n  BECMG 0300/0303 13004KT \n  BECMG 0306/0309 36012KT",
@@ -226,18 +226,20 @@
    "cls": "弱風"
   }
  ],
- "errors": [],
+ "errors": [
+  "MODEL: HTTP Error 429: Too Many Requests"
+ ],
  "assessment": {
   "current_cls": "弱風",
-  "current_north_comp": 2.8,
+  "current_north_comp": 0.0,
   "metar_shift_last3h": "南風→北風",
   "model_flip": null,
   "taf_flip": {
    "time_jst": "01/03 09:00",
    "to": "南風"
   },
-  "metar_age_min": 10
+  "metar_age_min": 11
  },
- "generated_at_utc": "2027-01-02T09:40Z",
- "generated_at_jst": "01/02 18:40"
+ "generated_at_utc": "2027-01-02T10:10Z",
+ "generated_at_jst": "01/02 19:10"
 }

@@ -1,8 +1,8 @@
 {
  "source": "https://www.ntrack.mlit.go.jp/NtrackTop/show",
  "current": {
-  "obs_utc": "2027-01-02T09:06Z",
-  "obs_jst": "01/02 18:06",
+  "obs_utc": "2027-01-02T10:00Z",
+  "obs_jst": "01/02 19:00",
   "ops": "南風",
   "period": "日中",
   "route": "従来",
@@ -13,42 +13,6 @@
   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
  },
  "recent": [
-  {
-   "obs_utc": "2027-01-02T03:20Z",
-   "obs_jst": "01/02 12:20",
-   "ops": "南風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "22/23",
-   "dep": "16L/16R",
-   "code": "dsfi1",
-   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
-  },
-  {
-   "obs_utc": "2027-01-02T03:30Z",
-   "obs_jst": "01/02 12:30",
-   "ops": "南風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "22/23",
-   "dep": "16L/16R",
-   "code": "dsfi1",
-   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
-  },
-  {
-   "obs_utc": "2027-01-02T04:00Z",
-   "obs_jst": "01/02 13:00",
-   "ops": "南風",
-   "period": "日中",
-   "route": "従来",
-   "weather": "好天",
-   "ldg": "22/23",
-   "dep": "16L/16R",
-   "code": "dsfi1",
-   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
-  },
   {
    "obs_utc": "2027-01-02T04:30Z",
    "obs_jst": "01/02 13:30",
@@ -216,6 +180,30 @@
    "dep": "16L/16R",
    "code": "dsfi1",
    "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2027-01-02T09:30Z",
+   "obs_jst": "01/02 18:30",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfi1",
+   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
+  },
+  {
+   "obs_utc": "2027-01-02T10:00Z",
+   "obs_jst": "01/02 19:00",
+   "ops": "南風",
+   "period": "日中",
+   "route": "従来",
+   "weather": "好天",
+   "ldg": "22/23",
+   "dep": "16L/16R",
+   "code": "dsfi1",
+   "raw": "LDA W RWY22/LDA W RWY23 LDG RWY 22/23 DEP RWY 16L/16R"
   }
  ],
  "flips_72h": [
@@ -242,5 +230,5 @@
   }
  ],
  "errors": [],
- "fetched_at_utc": "2027-01-02T09:10Z"
+ "fetched_at_utc": "2027-01-02T10:10Z"
 }
