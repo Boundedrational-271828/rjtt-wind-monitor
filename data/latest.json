@@ -140,81 +140,81 @@
   {
    "t_utc": "2027-01-02T07:00Z",
    "t_jst": "01/02 16:00",
-   "wdir": 252,
-   "wspd": 7.6,
-   "north_comp": 1.6,
-   "cls": "弱風"
+   "wdir": 271,
+   "wspd": 8.9,
+   "north_comp": 4.6,
+   "cls": "北風"
   },
   {
    "t_utc": "2027-01-02T08:00Z",
    "t_jst": "01/02 17:00",
-   "wdir": 235,
-   "wspd": 7.4,
-   "north_comp": -0.6,
+   "wdir": 257,
+   "wspd": 6.2,
+   "north_comp": 1.8,
    "cls": "弱風"
   },
   {
    "t_utc": "2027-01-02T09:00Z",
    "t_jst": "01/02 18:00",
+   "wdir": 239,
+   "wspd": 6.4,
+   "north_comp": -0.1,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T10:00Z",
+   "t_jst": "01/02 19:00",
+   "wdir": 239,
+   "wspd": 8.2,
+   "north_comp": -0.1,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T11:00Z",
+   "t_jst": "01/02 20:00",
+   "wdir": 235,
+   "wspd": 9.5,
+   "north_comp": -0.8,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T12:00Z",
+   "t_jst": "01/02 21:00",
+   "wdir": 238,
+   "wspd": 9.2,
+   "north_comp": -0.3,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T13:00Z",
+   "t_jst": "01/02 22:00",
+   "wdir": 241,
+   "wspd": 8.7,
+   "north_comp": 0.2,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T14:00Z",
+   "t_jst": "01/02 23:00",
+   "wdir": 237,
+   "wspd": 8.3,
+   "north_comp": -0.4,
+   "cls": "弱風"
+  },
+  {
+   "t_utc": "2027-01-02T15:00Z",
+   "t_jst": "01/03 00:00",
    "wdir": 237,
    "wspd": 7.9,
    "north_comp": -0.4,
    "cls": "弱風"
   },
   {
-   "t_utc": "2027-01-02T10:00Z",
-   "t_jst": "01/02 19:00",
-   "wdir": 238,
-   "wspd": 8.5,
-   "north_comp": -0.3,
-   "cls": "弱風"
-  },
-  {
-   "t_utc": "2027-01-02T11:00Z",
-   "t_jst": "01/02 20:00",
-   "wdir": 240,
-   "wspd": 8.5,
-   "north_comp": 0.0,
-   "cls": "弱風"
-  },
-  {
-   "t_utc": "2027-01-02T12:00Z",
-   "t_jst": "01/02 21:00",
-   "wdir": 242,
-   "wspd": 8.2,
-   "north_comp": 0.3,
-   "cls": "弱風"
-  },
-  {
-   "t_utc": "2027-01-02T13:00Z",
-   "t_jst": "01/02 22:00",
-   "wdir": 242,
-   "wspd": 8.2,
-   "north_comp": 0.3,
-   "cls": "弱風"
-  },
-  {
-   "t_utc": "2027-01-02T14:00Z",
-   "t_jst": "01/02 23:00",
-   "wdir": 239,
-   "wspd": 7.9,
-   "north_comp": -0.1,
-   "cls": "弱風"
-  },
-  {
-   "t_utc": "2027-01-02T15:00Z",
-   "t_jst": "01/03 00:00",
-   "wdir": 241,
-   "wspd": 7.6,
-   "north_comp": 0.1,
-   "cls": "弱風"
-  },
-  {
    "t_utc": "2027-01-02T16:00Z",
    "t_jst": "01/03 01:00",
-   "wdir": 241,
-   "wspd": 7.3,
-   "north_comp": 0.1,
+   "wdir": 239,
+   "wspd": 7.5,
+   "north_comp": -0.1,
    "cls": "弱風"
   },
   {
@@ -226,18 +226,23 @@
    "cls": "弱風"
   }
  ],
- "errors": [],
+ "errors": [
+  "METAR: HTTP Error 504: Gateway Time-out"
+ ],
  "assessment": {
   "current_cls": "南風",
   "current_north_comp": -3.3,
   "metar_shift_last3h": null,
-  "model_flip": null,
+  "model_flip": {
+   "time_jst": "01/02 16:00",
+   "to": "北風"
+  },
   "taf_flip": {
    "time_jst": "01/03 15:00",
    "to": "北風"
   },
-  "metar_age_min": 11
+  "metar_age_min": 41
  },
- "generated_at_utc": "2027-01-02T07:10Z",
- "generated_at_jst": "01/02 16:10"
+ "generated_at_utc": "2027-01-02T07:40Z",
+ "generated_at_jst": "01/02 16:40"
 }
